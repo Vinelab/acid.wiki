@@ -126,26 +126,26 @@ Note that the media "type" will be "video" instead of "image".
 Since we took the responsibility of displaying an Instagram media natively, we chose the attributes we need to complete this task. Here's a list of it with a brief description about the usage of each one.
 	
 #####	type
-Used to distinguish between the 2 types of media. It could be either "image" or "video".
+Used to distinguish between the 2 types of media. It could be either `image` or `video`.
 			
 ##### images
-It's an array of 3 types of image-objects: `low_resolution`, `thumbnail` and "standard_resolution". The proper resolution will be used depending on the device's resolution/density and the UI design implemented. In case of a "video" media, the image is the video's thumbnail.
-Each image-object contains the image "url", "width" and "height".
+It's an array of 3 types of image-objects: `low_resolution`, `thumbnail` and `standard_resolution`. The proper resolution will be used depending on the device's resolution/density and the UI design implemented. In case of a `video` media, the image is the video's thumbnail.
+Each image-object contains the image `url`, `width` and `height`.
 Keep in mind that an Instagram media is a square!
 			
 ##### videos
-It's an array of 3 types of MP4 video-objects: "low_bandwidth", "standard_resolution" and "low_resolution". The proper video is used in case the requirements of the app apply to play the media video in-app (whether above the thumbnail or in another page).
-Each video-object contains the video stream "url", "with" and "height".
+It's an array of 3 types of MP4 video-objects: `low_bandwidth`, `standard_resolution` and `low_resolution`. The proper video is used in case the requirements of the app apply to play the media video in-app (whether above the thumbnail or in another page).
+Each video-object contains the video stream `url, `with` and `height`.
 			
 ##### caption
-The caption object contains the "text" - input by the creator of the media - caption of the media image or video.
+The caption object contains the `text` - input by the creator of the media - caption of the media image or video.
 If the media was posted without a caption, the object will be null.
 			
 ##### tags
 It's an array of the text tags inside the caption. This is used in case the developer wants to highlight the hashtags of the caption.
 			
 ##### location
-It's an object describing the media location set by the creator containing details about the location (lat, lon, name and id).
+It's an object describing the media location set by the creator containing details about the location (`latitude`, `longitude`, `name` and `id`).
 If the media was posted without setting a location, the object will be null.
 			
 ##### link
@@ -158,7 +158,7 @@ This is the UNIX timestamp of when the media was posted by its creator. The time
 The media ID won't be used for now, but it's always good to have the ID!
 			
 ##### user
-The user object will hold the media creator's username, profile_picture url, id and his full_name. 
+The user object will hold the media creator's `username`, `profile_picture` url, `id` and his `full_name`. 
 			
 ##### comments & likes
 The "comments" and "likes" objects hold the comments/likes made on the current media. Both objects contain two elements: the "count" and the "data" (the actual comments/likes array list). Usually the embed media only displays the count of comments and likes, therefore the "count" element is the only useful value for these 2 objects.
