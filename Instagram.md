@@ -1,14 +1,14 @@
-## Introduction
+#### Introduction
 
 One of the components to be displayed is an Instagram content. An Instagram content is either an Image or a Video, so it's a Media content.
 Instagram provides an API for developers to access its content. 
 
-## Limitations
+#### Limitations
 
 One of the major drawbacks with Instagram, is that it doesn't provide a mobile SDK. So the only way around this is to make API HTTPS requests.
 In our case, we only need one call to fetch a Media detailed object, using the Media ID. Unfortunately, this request needs an authenticated token to be used, generated after one user logging in and granting the needed permissions. 
 
-## API
+#### API
 
 Instagram provides a documented API (https://instagram.com/developer/). In order to quickly try the different API requests, they provide also a console for that purpose (supporting also user login to get a valid access token).
 	
@@ -19,17 +19,17 @@ Since the fetching will be on the backend side to avoid the user's authenticatio
 Go to https://instagram.com/developer/clients/manage/ in order to generate one, proper to your application. 
 After generating a valid client id, the request will look like this: https://api.instagram.com/v1/media/shortcode/[shortcode]?client_id=[valid_client_id]		
 	
-## Media Object - Image
+#### Media Object - Image
 
-#### 1. Content URL
+##### Content URL
 
 		https://instagram.com/p/2OEXD-AJP7/
 		
-#### 2. API Call
+##### API Call
 
 		GET https://api.instagram.com/v1/media/shortcode/2OEXD-AJP7?client_id=[valid_client_id]		
 		
-#### 3. API Response
+##### API Response
 
 		"meta":  {
 			"code": 200
@@ -88,17 +88,17 @@ After generating a valid client id, the request will look like this: https://api
 			}
 		}
 
-## Media Object - Video
+#### Media Object - Video
 
-#### 1. Content URL:
+##### Content URL:
 
 		https://instagram.com/p/35SxkoDJ7H/
 		
-#### 2. API Call:
+##### API Call:
 
 		GET https://api.instagram.com/v1/media/shortcode/35SxkoDJ7H?access_token=[valid_access_token]
 		
-#### 3. API Response:
+##### API Response:
 
 When fetching a Video details, the response is the same as fetching an Image details, having an additional array for the "videos".
 Note that the media "type" will be "video" instead of "image".
@@ -121,44 +121,44 @@ Note that the media "type" will be "video" instead of "image".
 			}
 		}
 
-## Display Data
+#### Display Data-Types
 
 Since we took the responsibility of displaying an Instagram media natively, we chose the attributes we need to complete this task. Here's a list of it with a brief description about the usage of each one.
 	
-		1. "type"
-			Used to distinguish between the 2 types of media. It could be either "image" or "video".
+#####	type
+Used to distinguish between the 2 types of media. It could be either "image" or "video".
 			
-		2. "images"
-			It's an array of 3 types of image-objects: "low_resolution", "thumbnail" and "standard_resolution". The proper resolution will be used depending on the device's resolution/density and the UI design implemented. In case of a "video" media, the image is the video's thumbnail.
-			Each image-object contains the image "url", "width" and "height".
-			Keep in mind that an Instagram media is a square!
+##### images
+It's an array of 3 types of image-objects: "low_resolution", "thumbnail" and "standard_resolution". The proper resolution will be used depending on the device's resolution/density and the UI design implemented. In case of a "video" media, the image is the video's thumbnail.
+Each image-object contains the image "url", "width" and "height".
+Keep in mind that an Instagram media is a square!
 			
-		3. "videos"
-			It's an array of 3 types of MP4 video-objects: "low_bandwidth", "standard_resolution" and "low_resolution". The proper video is used in case the requirements of the app apply to play the media video in-app (whether above the thumbnail or in another page).
-			Each video-object contains the video stream "url", "with" and "height".
+##### videos
+It's an array of 3 types of MP4 video-objects: "low_bandwidth", "standard_resolution" and "low_resolution". The proper video is used in case the requirements of the app apply to play the media video in-app (whether above the thumbnail or in another page).
+Each video-object contains the video stream "url", "with" and "height".
 			
-		4. "caption"
-			The caption object contains the "text" - input by the creator of the media - caption of the media image or video.
-			If the media was posted without a caption, the object will be null.
+##### caption
+The caption object contains the "text" - input by the creator of the media - caption of the media image or video.
+If the media was posted without a caption, the object will be null.
 			
-		5. "tags"
-			It's an array of the text tags inside the caption. This is used in case the developer wants to highlight the hashtags of the caption.
+##### tags
+It's an array of the text tags inside the caption. This is used in case the developer wants to highlight the hashtags of the caption.
 			
-		6. "location"
-			It's an object describing the media location set by the creator containing details about the location (lat, lon, name and id).
-			If the media was posted without setting a location, the object will be null.
+##### location
+It's an object describing the media location set by the creator containing details about the location (lat, lon, name and id).
+If the media was posted without setting a location, the object will be null.
 			
-		7. "link"
-			The public link of the media, used for redirection when the app user clicks to open the Instagram media listed.
+##### link
+The public link of the media, used for redirection when the app user clicks to open the Instagram media listed.
 			
-		8. "created_time"
-			This is the UNIX timestamp of when the media was posted by its creator. The timestamp can be easily converted to the current device's timezone and displayed following the UI design format.
+##### created_time
+This is the UNIX timestamp of when the media was posted by its creator. The timestamp can be easily converted to the current device's timezone and displayed following the UI design format.
 			
-		9. "id"
-			The media ID won't be used for now, but it's always good to have the ID!
+##### id
+The media ID won't be used for now, but it's always good to have the ID!
 			
-		10. "user"
-			The user object will hold the media creator's username, profile_picture url, id and his full_name. 
+##### user
+The user object will hold the media creator's username, profile_picture url, id and his full_name. 
 			
-		11. "comments" and "likes"
-			The "comments" and "likes" objects hold the comments/likes made on the current media. Both objects contain two elements: the "count" and the "data" (the actual comments/likes array list). Usually the embed media only displays the count of comments and likes, therefore the "count" element is the only useful value for these 2 objects.
+##### comments & likes
+The "comments" and "likes" objects hold the comments/likes made on the current media. Both objects contain two elements: the "count" and the "data" (the actual comments/likes array list). Usually the embed media only displays the count of comments and likes, therefore the "count" element is the only useful value for these 2 objects.
