@@ -129,7 +129,7 @@ Since we took the responsibility of displaying an Instagram media natively, we c
 Used to distinguish between the 2 types of media. It could be either "image" or "video".
 			
 ##### images
-It's an array of 3 types of image-objects: "low_resolution", "thumbnail" and "standard_resolution". The proper resolution will be used depending on the device's resolution/density and the UI design implemented. In case of a "video" media, the image is the video's thumbnail.
+It's an array of 3 types of image-objects: `low_resolution`, `thumbnail` and "standard_resolution". The proper resolution will be used depending on the device's resolution/density and the UI design implemented. In case of a "video" media, the image is the video's thumbnail.
 Each image-object contains the image "url", "width" and "height".
 Keep in mind that an Instagram media is a square!
 			
