@@ -90,15 +90,15 @@ After generating a valid client id, the request will look like this: https://api
 
 #### Media Object - Video
 
-##### Content URL:
+##### Content URL
 
 		https://instagram.com/p/35SxkoDJ7H/
 		
-##### API Call:
+##### API Call
 
 		GET https://api.instagram.com/v1/media/shortcode/35SxkoDJ7H?access_token=[valid_access_token]
 		
-##### API Response:
+##### API Response
 
 When fetching a Video details, the response is the same as fetching an Image details, having an additional array for the "videos".
 Note that the media "type" will be "video" instead of "image".
