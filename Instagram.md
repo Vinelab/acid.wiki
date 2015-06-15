@@ -1,36 +1,35 @@
 ## Introduction
 
-	One of the components to be displayed is an Instagram content. An Instagram content is either an Image or a Video, so it's a Media content.
-	Instagram provides an API for developers to access its content. 
+One of the components to be displayed is an Instagram content. An Instagram content is either an Image or a Video, so it's a Media content.
+Instagram provides an API for developers to access its content. 
 
 ## Limitations
 
-	One of the major drawbacks with Instagram, is that it doesn't provide a mobile SDK. So the only way around this is to make API HTTPS requests.
-	In our case, we only need one call to fetch a Media detailed object, using the Media ID. Unfortunately, this request needs an authenticated token to be used, generated after one user logging in and granting the needed permissions. 
+One of the major drawbacks with Instagram, is that it doesn't provide a mobile SDK. So the only way around this is to make API HTTPS requests.
+In our case, we only need one call to fetch a Media detailed object, using the Media ID. Unfortunately, this request needs an authenticated token to be used, generated after one user logging in and granting the needed permissions. 
 
 ## API
 
-	Instagram provides a documented API ( https://instagram.com/developer/ ). In order to quickly try the different API requests, they provide also a console for that purpose (supporting also user login to get a valid access token).
+Instagram provides a documented API (https://instagram.com/developer/). In order to quickly try the different API requests, they provide also a console for that purpose (supporting also user login to get a valid access token).
 	
-	We're aiming to fetch a certain Media details using the url provided by the embed code, so we have the media shortcode not the media id. The end-point is https://instagram.com/developer/endpoints/media/#get_media_by_shortcode .	
-	
-	For example: 	
-		https://api.instagram.com/v1/media/shortcode/[shortcode]?access_token=[valid_access_token]
+We're aiming to fetch a certain Media details using the url provided by the embed code, so we have the media shortcode not the media id. The end-point is https://instagram.com/developer/endpoints/media/#get_media_by_shortcode.	
+For example: https://api.instagram.com/v1/media/shortcode/[shortcode]?access_token=[valid_access_token]
 		
-	Since the fetching will be on the backend side to avoid the user's authentication process, the API enables us to use a client id instead of the access token parameter. Go to https://instagram.com/developer/clients/manage/ in order to generate one, proper to your application. After generating a valid client id, the request will look like this:
-		https://api.instagram.com/v1/media/shortcode/[shortcode]?client_id=[valid_client_id]		
+Since the fetching will be on the backend side to avoid the user's authentication process, the API enables us to use a client id instead of the access token parameter. 
+Go to https://instagram.com/developer/clients/manage/ in order to generate one, proper to your application. 
+After generating a valid client id, the request will look like this: https://api.instagram.com/v1/media/shortcode/[shortcode]?client_id=[valid_client_id]		
 	
 ## Media Object - Image
 
-	1. Content url
+#### 1. Content URL
 
 		https://instagram.com/p/2OEXD-AJP7/
 		
-	2. API call
+#### 2. API Call
 
 		GET https://api.instagram.com/v1/media/shortcode/2OEXD-AJP7?client_id=[valid_client_id]		
 		
-	3. API response
+#### 3. API Response
 
 		"meta":  {
 			"code": 200
@@ -91,18 +90,18 @@
 
 ## Media Object - Video
 
-	1. Content:
+#### 1. Content URL:
 
 		https://instagram.com/p/35SxkoDJ7H/
 		
-	2. API call:
+#### 2. API Call:
 
 		GET https://api.instagram.com/v1/media/shortcode/35SxkoDJ7H?access_token=[valid_access_token]
 		
-	3. API response:
+#### 3. API Response:
 
-		When fetching a Video details, the response is the same as fetching an Image details, having an additional array for the "videos".
-		Note that the media "type" will be "video" instead of "image".
+When fetching a Video details, the response is the same as fetching an Image details, having an additional array for the "videos".
+Note that the media "type" will be "video" instead of "image".
 		
 		"videos":  {
 			"low_bandwidth":  {
@@ -124,7 +123,7 @@
 
 ## Data needed for display
 
-	Since we took the responsibility of displaying an Instagram media natively, we chose the attributes we need to complete this task. Here's a list of it with a brief description about the usage of each one.
+Since we took the responsibility of displaying an Instagram media natively, we chose the attributes we need to complete this task. Here's a list of it with a brief description about the usage of each one.
 	
 		1. "type"
 			Used to distinguish between the 2 types of media. It could be either "image" or "video".
