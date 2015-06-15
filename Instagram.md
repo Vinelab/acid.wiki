@@ -121,7 +121,7 @@ Note that the media "type" will be "video" instead of "image".
 			}
 		}
 
-## Data needed for display
+## Display Data
 
 Since we took the responsibility of displaying an Instagram media natively, we chose the attributes we need to complete this task. Here's a list of it with a brief description about the usage of each one.
 	
