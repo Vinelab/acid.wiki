@@ -19,7 +19,8 @@ The Android devs should feel more excited than the others, because the YouTube A
 
 ##### iOS
 
-The important difference here is that the iOS embedded player is a UIWebView component. The controls are not part of the player. Tapping on the player will only trigger the play/pause actions. The developers can fully customize the controls and set it according to the UI design. Not to forget that the library provides callbacks such as playback state changes and playback errors. The limitations of the library are described [here](https://developers.google.com/youtube/v3/guides/ios_youtube_helper#best-practices-and-limitations).
+The important difference here is that the iOS embedded player is a UIWebView component. The controls are not part of the player. Tapping on the player will only trigger the play/pause actions. The developers can fully customize the controls and set it according to the UI design. Not to forget that the library provides callbacks such as playback state changes and playback errors. The limitations of the library are described [here](https://developers.google.com/youtube/v3/guides/ios_youtube_helper#best-practices-and-limitations). 
+In our case, we will custom the controls like the YouTube ones, in order to give the native look to the player.
 
 #### Playing a Video
 
@@ -28,6 +29,6 @@ For example, in order to play this video https://www.youtube.com/watch?v=DAMUbo6
 
 #### Remarks
 
-In the current version v3, the daily free quota is 50,000,000 units per day. A unit is described by Google as [following](https://developers.google.com/youtube/v3/getting-started#quota). It's not obvious what is the cost to playback a video using the API, so this is to be clarified.
+In the current version 3 of the API, the daily free quota is 50,000,000 units per day. A unit is described by Google as [following](https://developers.google.com/youtube/v3/getting-started#quota). It's not obvious what is the cost to playback a video using the API, so this is to be clarified.
 
-In our case, we only need to play the video, without any further actions (The full screen option is a must though). In Android, there's a in-player button to open the video outside the app (via Intent). In iOS, this can be easly done, since the video's url can be generated using it's ID.
+UI/UX wise, we only need to play the video, without any further actions (The full screen option is a must though). In Android, there's a in-player button to open the video outside the app (via Intent). In iOS, this can be easly done, since the video's url can be generated using its ID.
