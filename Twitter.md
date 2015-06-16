@@ -1,6 +1,6 @@
 #### Introduction
 
-Ever since Twitter has made it possible to display fully functional tweets on a website in a simple way, we started seeing embedded tweets all around in online articles. A tweet can be a simple text. It can also contain an image or a gallery of images. Twitter provides an API to access its content.
+Ever since Twitter has made it possible to display fully functional tweets on a website in a simple way, we started seeing embedded tweets all around in online articles. A tweet can be a simple text. It can also contain a gallery of photos ([up to 4](https://support.twitter.com/groups/51-me/topics/210-photos-media/articles/20156423-posting-photos-on-twitter)), one GIF or even a single video. Twitter provides an API to access its content.
 
 #### Twitter API
 
@@ -37,8 +37,526 @@ Regarding fetching the Tweet object, Fabric can still be useful for that purpose
 
 Well the users have to wait to have those for now. We're gonna start by loading an embedded tweet with a native look. Once the SDK offers more juice, we'll offer it for users later on.
 
+##### Twitter API Console
+
+Twitter provides an [online console](https://dev.twitter.com/rest/tools/console) to explore its API, similar to the one provided by Instagram (powered by apigee). In order to check a tweet object, the API request to be made has the following format: https://api.twitter.com/1.1/statuses/show/[tweet_id].json.
+
 #### Tweet Object
 
 https://dev.twitter.com/overview/api/tweets
+
+##### Tweet with no media
+
+```json
+{
+  "created_at": "Tue Jun 16 09:39:49 +0000 2015",
+  "id": 610743573676458000,
+  "id_str": "610743573676457984",
+  "text": "@mulkave exploring tweets for #acid https://t.co/Nia6hWkp8A",
+  "source": "<a href="http://twitter.com" rel="nofollow">Twitter Web Client</a>",
+  "truncated": false,
+  "in_reply_to_status_id": null,
+  "in_reply_to_status_id_str": null,
+  "in_reply_to_user_id": 158660252,
+  "in_reply_to_user_id_str": "158660252",
+  "in_reply_to_screen_name": "mulkave",
+  "user":  {
+    "id": 407598537,
+    "id_str": "407598537",
+    "name": "Nabil Souk",
+    "screen_name": "NabilSouk",
+    "location": "",
+    "description": "",
+    "url": null,
+    "entities":  {
+      "description":  {
+        "urls":  []
+      }
+    },
+    "protected": false,
+    "followers_count": 66,
+    "friends_count": 86,
+    "listed_count": 0,
+    "created_at": "Tue Nov 08 08:43:24 +0000 2011",
+    "favourites_count": 6,
+    "utc_offset": 10800,
+    "time_zone": "Jerusalem",
+    "geo_enabled": false,
+    "verified": false,
+    "statuses_count": 136,
+    "lang": "en",
+    "contributors_enabled": false,
+    "is_translator": false,
+    "is_translation_enabled": false,
+    "profile_background_color": "C0DEED",
+    "profile_background_image_url": "http://abs.twimg.com/images/themes/theme1/bg.png",
+    "profile_background_image_url_https": "https://abs.twimg.com/images/themes/theme1/bg.png",
+    "profile_background_tile": false,
+    "profile_image_url": "http://pbs.twimg.com/profile_images/378800000429697618/92527ba3a1b35f7465bb44a29ee79a83_normal.jpeg",
+    "profile_image_url_https": "https://pbs.twimg.com/profile_images/378800000429697618/92527ba3a1b35f7465bb44a29ee79a83_normal.jpeg",
+    "profile_link_color": "0084B4",
+    "profile_sidebar_border_color": "C0DEED",
+    "profile_sidebar_fill_color": "DDEEF6",
+    "profile_text_color": "333333",
+    "profile_use_background_image": true,
+    "default_profile": true,
+    "default_profile_image": false,
+    "following": false,
+    "follow_request_sent": false,
+    "notifications": false
+  },
+  "geo": null,
+  "coordinates": null,
+  "place": null,
+  "contributors": null,
+  "is_quote_status": false,
+  "retweet_count": 0,
+  "favorite_count": 0,
+  "entities":  {
+    "hashtags":  [
+       {
+        "text": "acid",
+        "indices":  [
+          30,
+          35
+        ]
+      }
+    ],
+    "symbols":  [],
+    "user_mentions":  [
+       {
+        "screen_name": "mulkave",
+        "name": "Abed Halawi",
+        "id": 158660252,
+        "id_str": "158660252",
+        "indices":  [
+          0,
+          8
+        ]
+      }
+    ],
+    "urls":  [
+       {
+        "url": "https://t.co/Nia6hWkp8A",
+        "expanded_url": "https://github.com/Vinelab/acid",
+        "display_url": "github.com/Vinelab/acid",
+        "indices":  [
+          36,
+          59
+        ]
+      }
+    ]
+  },
+  "favorited": false,
+  "retweeted": false,
+  "possibly_sensitive": false,
+  "possibly_sensitive_appealable": false,
+  "lang": "en"
+}
+```
+
+##### Tweet with Photos
+
+The difference with media tweets is in the `entities` object. Also there's an additional object called `extended_entities` containing the list of media.
+
+```json
+{
+  "entities": {
+    "hashtags": [
+      {
+        "text": "acid",
+        "indices": [
+          19,
+          24
+        ]
+      },
+      {
+        "text": "testing",
+        "indices": [
+          25,
+          33
+        ]
+      }
+    ],
+    "symbols": [],
+    "user_mentions": [],
+    "urls": [],
+    "media": [
+      {
+        "id": 610734393812848600,
+        "id_str": "610734393812848641",
+        "indices": [
+          34,
+          56
+        ],
+        "media_url": "http://pbs.twimg.com/ext_tw_video_thumb/610734393812848641/pu/img/mv3kJii0RAY0FDS0.jpg",
+        "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/610734393812848641/pu/img/mv3kJii0RAY0FDS0.jpg",
+        "url": "http://t.co/ux9nTY6bYz",
+        "display_url": "pic.twitter.com/ux9nTY6bYz",
+        "expanded_url": "http://twitter.com/NabilSouk/status/610734477288054784/video/1",
+        "type": "photo",
+        "sizes": {
+          "small": {
+            "w": 340,
+            "h": 340,
+            "resize": "fit"
+          },
+          "thumb": {
+            "w": 150,
+            "h": 150,
+            "resize": "crop"
+          },
+          "medium": {
+            "w": 600,
+            "h": 600,
+            "resize": "fit"
+          },
+          "large": {
+            "w": 720,
+            "h": 720,
+            "resize": "fit"
+          }
+        }
+      }
+    ]
+  },
+  "extended_entities": {
+    "media": [
+      {
+        "id": 610734393812848600,
+        "id_str": "610734393812848641",
+        "indices": [
+          34,
+          56
+        ],
+        "media_url": "http://pbs.twimg.com/ext_tw_video_thumb/610734393812848641/pu/img/mv3kJii0RAY0FDS0.jpg",
+        "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/610734393812848641/pu/img/mv3kJii0RAY0FDS0.jpg",
+        "url": "http://t.co/ux9nTY6bYz",
+        "display_url": "pic.twitter.com/ux9nTY6bYz",
+        "expanded_url": "http://twitter.com/NabilSouk/status/610734477288054784/video/1",
+        "type": "video",
+        "sizes": {
+          "small": {
+            "w": 340,
+            "h": 340,
+            "resize": "fit"
+          },
+          "thumb": {
+            "w": 150,
+            "h": 150,
+            "resize": "crop"
+          },
+          "medium": {
+            "w": 600,
+            "h": 600,
+            "resize": "fit"
+          },
+          "large": {
+            "w": 720,
+            "h": 720,
+            "resize": "fit"
+          }
+        },
+        "video_info": {
+          "aspect_ratio": [
+            1,
+            1
+          ],
+          "duration_millis": 10455,
+          "variants": [
+            {
+              "bitrate": 832000,
+              "content_type": "video/mp4",
+              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/vid/480x480/svOQRtsg94W66Zr0.mp4"
+            },
+            {
+              "content_type": "application/dash+xml",
+              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/pl/azx-E1kFU4FA2PD_.mpd"
+            },
+            {
+              "content_type": "application/x-mpegURL",
+              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/pl/azx-E1kFU4FA2PD_.m3u8"
+            },
+            {
+              "bitrate": 832000,
+              "content_type": "video/webm",
+              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/vid/480x480/svOQRtsg94W66Zr0.webm"
+            },
+            {
+              "bitrate": 320000,
+              "content_type": "video/mp4",
+              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/vid/240x240/qA00O7ouv0intIo-.mp4"
+            },
+            {
+              "bitrate": 1280000,
+              "content_type": "video/mp4",
+              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/vid/720x720/a-ircgL-kc-uY47E.mp4"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
+```
+
+##### Tweet with Video
+
+In the `extended_entities`, the `media` object will have a key `type` indicating `video`
+
+```json
+{
+"entities": {
+    "hashtags": [
+      {
+        "text": "acid",
+        "indices": [
+          19,
+          24
+        ]
+      },
+      {
+        "text": "testing",
+        "indices": [
+          25,
+          33
+        ]
+      }
+    ],
+    "symbols": [],
+    "user_mentions": [],
+    "urls": [],
+    "media": [
+      {
+        "id": 610734393812848600,
+        "id_str": "610734393812848641",
+        "indices": [
+          34,
+          56
+        ],
+        "media_url": "http://pbs.twimg.com/ext_tw_video_thumb/610734393812848641/pu/img/mv3kJii0RAY0FDS0.jpg",
+        "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/610734393812848641/pu/img/mv3kJii0RAY0FDS0.jpg",
+        "url": "http://t.co/ux9nTY6bYz",
+        "display_url": "pic.twitter.com/ux9nTY6bYz",
+        "expanded_url": "http://twitter.com/NabilSouk/status/610734477288054784/video/1",
+        "type": "photo",
+        "sizes": {
+          "small": {
+            "w": 340,
+            "h": 340,
+            "resize": "fit"
+          },
+          "thumb": {
+            "w": 150,
+            "h": 150,
+            "resize": "crop"
+          },
+          "medium": {
+            "w": 600,
+            "h": 600,
+            "resize": "fit"
+          },
+          "large": {
+            "w": 720,
+            "h": 720,
+            "resize": "fit"
+          }
+        }
+      }
+    ]
+  },
+  "extended_entities": {
+    "media": [
+      {
+        "id": 610734393812848600,
+        "id_str": "610734393812848641",
+        "indices": [
+          34,
+          56
+        ],
+        "media_url": "http://pbs.twimg.com/ext_tw_video_thumb/610734393812848641/pu/img/mv3kJii0RAY0FDS0.jpg",
+        "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/610734393812848641/pu/img/mv3kJii0RAY0FDS0.jpg",
+        "url": "http://t.co/ux9nTY6bYz",
+        "display_url": "pic.twitter.com/ux9nTY6bYz",
+        "expanded_url": "http://twitter.com/NabilSouk/status/610734477288054784/video/1",
+        "type": "video",
+        "sizes": {
+          "small": {
+            "w": 340,
+            "h": 340,
+            "resize": "fit"
+          },
+          "thumb": {
+            "w": 150,
+            "h": 150,
+            "resize": "crop"
+          },
+          "medium": {
+            "w": 600,
+            "h": 600,
+            "resize": "fit"
+          },
+          "large": {
+            "w": 720,
+            "h": 720,
+            "resize": "fit"
+          }
+        },
+        "video_info": {
+          "aspect_ratio": [
+            1,
+            1
+          ],
+          "duration_millis": 10455,
+          "variants": [
+            {
+              "bitrate": 832000,
+              "content_type": "video/mp4",
+              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/vid/480x480/svOQRtsg94W66Zr0.mp4"
+            },
+            {
+              "content_type": "application/dash+xml",
+              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/pl/azx-E1kFU4FA2PD_.mpd"
+            },
+            {
+              "content_type": "application/x-mpegURL",
+              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/pl/azx-E1kFU4FA2PD_.m3u8"
+            },
+            {
+              "bitrate": 832000,
+              "content_type": "video/webm",
+              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/vid/480x480/svOQRtsg94W66Zr0.webm"
+            },
+            {
+              "bitrate": 320000,
+              "content_type": "video/mp4",
+              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/vid/240x240/qA00O7ouv0intIo-.mp4"
+            },
+            {
+              "bitrate": 1280000,
+              "content_type": "video/mp4",
+              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/vid/720x720/a-ircgL-kc-uY47E.mp4"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
+```
+
+##### Tweet with GIF
+
+In the `extended_entities`, the `media` object will have a key `type` indicating `animated_gif`
+
+```json
+{
+  "entities": {
+    "hashtags": [
+      {
+        "text": "acid",
+        "indices": [
+          29,
+          34
+        ]
+      }
+    ],
+    "symbols": [],
+    "user_mentions": [],
+    "urls": [],
+    "media": [
+      {
+        "id": 610752067745919000,
+        "id_str": "610752067745918976",
+        "indices": [
+          35,
+          57
+        ],
+        "media_url": "http://pbs.twimg.com/tweet_video_thumb/CHnTxQvUsAAGDnT.png",
+        "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/CHnTxQvUsAAGDnT.png",
+        "url": "http://t.co/4ycWcXkjtR",
+        "display_url": "pic.twitter.com/4ycWcXkjtR",
+        "expanded_url": "http://twitter.com/NabilSouk/status/610752069696360448/photo/1",
+        "type": "photo",
+        "sizes": {
+          "small": {
+            "w": 340,
+            "h": 340,
+            "resize": "fit"
+          },
+          "thumb": {
+            "w": 150,
+            "h": 150,
+            "resize": "crop"
+          },
+          "medium": {
+            "w": 500,
+            "h": 500,
+            "resize": "fit"
+          },
+          "large": {
+            "w": 500,
+            "h": 500,
+            "resize": "fit"
+          }
+        }
+      }
+    ]
+  },
+  "extended_entities": {
+    "media": [
+      {
+        "id": 610752067745919000,
+        "id_str": "610752067745918976",
+        "indices": [
+          35,
+          57
+        ],
+        "media_url": "http://pbs.twimg.com/tweet_video_thumb/CHnTxQvUsAAGDnT.png",
+        "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/CHnTxQvUsAAGDnT.png",
+        "url": "http://t.co/4ycWcXkjtR",
+        "display_url": "pic.twitter.com/4ycWcXkjtR",
+        "expanded_url": "http://twitter.com/NabilSouk/status/610752069696360448/photo/1",
+        "type": "animated_gif",
+        "sizes": {
+          "small": {
+            "w": 340,
+            "h": 340,
+            "resize": "fit"
+          },
+          "thumb": {
+            "w": 150,
+            "h": 150,
+            "resize": "crop"
+          },
+          "medium": {
+            "w": 500,
+            "h": 500,
+            "resize": "fit"
+          },
+          "large": {
+            "w": 500,
+            "h": 500,
+            "resize": "fit"
+          }
+        },
+        "video_info": {
+          "aspect_ratio": [
+            1,
+            1
+          ],
+          "variants": [
+            {
+              "bitrate": 0,
+              "content_type": "video/mp4",
+              "url": "https://pbs.twimg.com/tweet_video/CHnTxQvUsAAGDnT.mp4"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
+```
 
 #### Display Data-Types
