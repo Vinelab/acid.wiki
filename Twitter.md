@@ -41,7 +41,7 @@ Well the users have to wait to have those for now. We're gonna start by loading 
 
 Since this is the first version, we're gonna keep it simple. A native embedded tweet will look something like this: 
 
-![](http://postimg.org/image/g8ie6tm71/)
+![](http://s6.postimg.org/l75wlcq01/tweet_screenshot.jpg)
 
 As it shows, we will display the owner's info, the tweet text if any, and a preview of the tweet's media if added of any kind (a static preview, no video playback).
 
