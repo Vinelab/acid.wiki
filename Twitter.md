@@ -571,6 +571,10 @@ In the `extended_entities`, the `media` object will have a key `type` indicating
 
 Since we have set our goal in terms of UI previously, here's a list of the needed data-types:
 
+##### created_at
+
+The UTC time (String) when this Tweet was created.
+
 ##### id
 
 The Int64 tweet ID.
