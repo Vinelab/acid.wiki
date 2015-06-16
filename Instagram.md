@@ -135,7 +135,7 @@ Keep in mind that an Instagram media is a square!
 			
 ##### videos
 It's an array of 3 types of MP4 video-objects: `low_bandwidth`, `standard_resolution` and `low_resolution`. The proper video is used in case the requirements of the app apply to play the media video in-app (whether above the thumbnail or in another page).
-Each video-object contains the video stream `url, `with` and `height`.
+Each video-object contains the video stream `url`, `width` and `height`.
 			
 ##### caption
 The caption object contains the `text` - input by the creator of the media - caption of the media image or video.
