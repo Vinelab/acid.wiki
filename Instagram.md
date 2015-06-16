@@ -12,7 +12,7 @@ In our case, we only need one call to fetch a Media detailed object, using the M
 
 Instagram provides a documented API (https://instagram.com/developer/). In order to quickly try the different API requests, they provide also a console for that purpose (supporting also user login to get a valid access token).
 	
-We're aiming to fetch a certain Media details using the url provided by the embed code, so we have the media shortcode not the media id. The end-point is https://instagram.com/developer/endpoints/media/#get_media_by_shortcode.	
+We're aiming to fetch a certain Media details using the URL provided by the embed code, so we have the media shortcode not the media id. The end-point is https://instagram.com/developer/endpoints/media/#get_media_by_shortcode.	
 For example: https://api.instagram.com/v1/media/shortcode/[shortcode]?access_token=[valid_access_token]
 		
 Since the fetching will be on the backend side to avoid the user's authentication process, the API enables us to use a client id instead of the access token parameter. 
@@ -161,4 +161,4 @@ The media ID won't be used for now, but it's always good to have the ID!
 The user object will hold the media creator's `username`, `profile_picture` url, `id` and his `full_name`. 
 			
 ##### comments & likes
-The "comments" and "likes" objects hold the comments/likes made on the current media. Both objects contain two elements: the "count" and the "data" (the actual comments/likes array list). Usually the embed media only displays the count of comments and likes, therefore the "count" element is the only useful value for these 2 objects.
+The `comments` and `likes` objects hold the comments/likes made on the current media. Both objects contain two elements: the `count` and the `data` (the actual comments/likes array list). Usually the embed media only displays the count of comments and likes, therefore the `count` element is the only useful value for these 2 objects.
