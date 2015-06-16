@@ -31,4 +31,4 @@ For example, in order to play this video https://www.youtube.com/watch?v=DAMUbo6
 
 In the current version 3 of the API, the daily free quota is 50,000,000 units per day. A unit is described by Google as [following](https://developers.google.com/youtube/v3/getting-started#quota). It's not obvious what is the cost to playback a video using the API, so this is to be clarified.
 
-UI/UX wise, we only need to play the video, without any further actions (The full screen option is a must though). In Android, there's a in-player button to open the video outside the app (via Intent). In iOS, this can be easly done, since the video's url can be generated using its ID.
+UI/UX wise, we only need to play the video, without any further actions (The full screen option is a must though). In Android, there's a in-player button to open the video outside the app (via Intent). In iOS, this can be easly done, since the video's URL can be generated using its ID.
