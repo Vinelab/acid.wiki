@@ -27,6 +27,10 @@ In our case, we will custom the controls like the YouTube ones, in order to give
 Once the application is registered, and the libraries are hooked, the developers can easily add the player component. All the data needed to play a video is the video's YouTube ID. 
 For example, in order to play this video https://www.youtube.com/watch?v=DAMUbo6it4k, the ID is **DAMUbo6it4k**.
 
+#### Video Thumbnails
+
+In case the UX team decided to only display the video's thumbnail instead of an actual player, [here's](http://stackoverflow.com/questions/2068344/how-do-i-get-a-youtube-video-thumbnail-from-the-youtube-api) how to access those resources using only the video's ID.
+
 #### Remarks
 
 In the current version 3 of the API, the daily free quota is 50,000,000 units per day. A unit is described by Google as [following](https://developers.google.com/youtube/v3/getting-started#quota). It's not obvious what is the cost to playback a video using the API, so this is to be clarified.
