@@ -43,7 +43,7 @@ Twitter provides an [online console](https://dev.twitter.com/rest/tools/console)
 
 #### Tweet Object
 
-https://dev.twitter.com/overview/api/tweets
+After checking the different tweet options, the tweet objects can be listed as 4. All tweet objects have the same structure, only the ones that contain some media will have an extra attribute.
 
 ##### Tweet with no media
 
@@ -560,3 +560,4 @@ In the `extended_entities`, the `media` object will have a key `type` indicating
 ```
 
 #### Display Data-Types
+
