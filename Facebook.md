@@ -51,12 +51,12 @@ No. And this is the reason why we have to make our own custom view in order to d
   }, 
   "message": "Hello everybody!!! 3an tsawrouuuuuuuu?", 
   "updated_time": "2015-06-16T14:58:37+0000"
+  "comments": {}, 
   "likes": {}
-  "comments": {}
 }
 ```
 
-##### Photo
+##### Status with 
 
 ```json
 {
