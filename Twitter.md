@@ -37,7 +37,15 @@ Regarding fetching the Tweet object, Fabric can still be useful for that purpose
 
 Well the users have to wait to have those for now. We're gonna start by loading an embedded tweet with a native look. Once the SDK offers more juice, we'll offer it for users later on.
 
-##### Twitter API Console
+#### Tweet UI Element
+
+Since this is the first version, we're gonna keep it simple. A native embedded tweet will look something like this: 
+
+![twee-ui-element](https://www.dropbox.com/s/x3n4yqhqj2m45eb/tweet-screenshot.jpg?dl=0)
+
+As it shows, we will display the owner's info, the tweet text if any, and a preview of the tweet's media if added of any kind (a static preview, no video playback).
+
+#### Twitter API Console
 
 Twitter provides an [online console](https://dev.twitter.com/rest/tools/console) to explore its API, similar to the one provided by Instagram (powered by apigee). In order to check a tweet object, the API request to be made has the following format: https://api.twitter.com/1.1/statuses/show/[tweet_id].json.
 
@@ -561,3 +569,4 @@ In the `extended_entities`, the `media` object will have a key `type` indicating
 
 #### Display Data-Types
 
+Since we have set our goal in terms of UI previously, here's a list of the needed data-types:
