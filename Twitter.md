@@ -41,7 +41,7 @@ Well the users have to wait to have those for now. We're gonna start by loading 
 
 Since this is the first version, we're gonna keep it simple. A native embedded tweet will look something like this: 
 
-![twee-ui-element](https://www.dropbox.com/s/x3n4yqhqj2m45eb/tweet-screenshot.jpg?dl=0)
+![](https://www.dropbox.com/s/x3n4yqhqj2m45eb/tweet-screenshot.jpg?dl=0)
 
 As it shows, we will display the owner's info, the tweet text if any, and a preview of the tweet's media if added of any kind (a static preview, no video playback).
 
@@ -570,3 +570,21 @@ In the `extended_entities`, the `media` object will have a key `type` indicating
 #### Display Data-Types
 
 Since we have set our goal in terms of UI previously, here's a list of the needed data-types:
+
+##### id
+
+The Int64 tweet ID.
+
+##### text
+
+The UTF-8 text of the status update.
+
+##### user
+
+The `user` object contains info related to the tweet creator. It holds a large number of attributes. We will use the following: `id`, `name`, `screen_name`, `verified` (boolean indicating if the user is Twitter verified or not) and `profile_image_url`.
+
+##### entities
+
+The `entities` object will hold an indication of a media if any. All the media added will be listed in the `extended_entities`. We will only be using the `media` object if found.
+
+The `media` holds the details of the preview photo we want to display. We are only concerned with the `media_url` attribute for now. To set the size of the photo needed for display, there's a `sizes` object indicating the possible resolutions. Each size has its own `width` and `height`, and the `resize` scale type. Adding :[size_name] in the end of the photo url is how to use this option.
