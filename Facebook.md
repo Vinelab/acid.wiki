@@ -194,7 +194,7 @@ It's basically a link shared on the feed.
 
 **width** The width of this photo in pixels (unsigned int32)
 
-**images** The array of the different representations of the photo. Each representation is a **Platform Image Source** object containing the `height`, `width` and image `source` URL.
+**images** The array of the different representations of the photo. Each representation is a "Platform Image Source" object containing the `height`, `width` and image `source` URL.
 
 **link** The URL of the photo on Facebook.
 
