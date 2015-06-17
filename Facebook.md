@@ -209,7 +209,10 @@ It represents a single photo posted on the profile of a user or a page. Adding m
 ##### Video
 
 It represents a video posted on the profile of a user or a page. When embedding a video whether by selecting "embed post" or "embed video" will result in the same object. 
-Note that the cover object containing the cover-image URL is not being returned by the API.
+
+##### Event
+
+It represents a Facebook event created. Note that the `cover` object containing the cover-image URL of the event is not being returned by the API.
 
 ```json
 {
