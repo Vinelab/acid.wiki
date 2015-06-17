@@ -32,6 +32,11 @@ In iOS, the app user must input his credentials for Facebook in the device's set
 
 No. And this is the reason why we have to make our own custom view in order to display a Facebook embedded Post.
 
+##### What are we looking at here?
+
+In the rest we're gonna explain the type of data-objects we're gonna handle. Trying to display these different types is somehow tricky, because the objects differ. It's not like the Twitter or Instagram case. 
+We've also notices that not all the expected data in a object is received, so we will be trying to use a custom view for each type, and display the maximum data we have in order to cover the Facebook case.
+
 #### Post Object
 
 We're looking at 4 types that we're gonna support here: [status](https://developers.facebook.com/docs/graph-api/reference/v2.3/status), [photo](https://developers.facebook.com/docs/graph-api/reference/v2.3/photo), [video](https://developers.facebook.com/docs/graph-api/reference/2.3/video), [link](https://developers.facebook.com/docs/graph-api/reference/v2.3/link) and an [event](https://developers.facebook.com/docs/graph-api/reference/v2.3/event). For each type we will list an example response, and give the new useful attributes some definitions.
@@ -305,5 +310,3 @@ It represents a Facebook event created. Note that the `cover` object containing 
 `owner` is the same as `from`. It indicates the profile that created the event.
 
 `start_time` is the String UTC start time of the event.
-
-#### Post UI Element
