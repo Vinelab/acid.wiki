@@ -31,6 +31,7 @@ After generating a valid client id, the request will look like this: https://api
 		
 ##### API Response
 
+```json
 		"meta":  {
 			"code": 200
 		},
@@ -87,6 +88,7 @@ After generating a valid client id, the request will look like this: https://api
 				full_name: "نبيل سوق"
 			}
 		}
+```
 
 #### Media Object - Video
 
@@ -103,6 +105,7 @@ After generating a valid client id, the request will look like this: https://api
 When fetching a Video details, the response is the same as fetching an Image details, having an additional array for the "videos".
 Note that the media "type" will be "video" instead of "image".
 		
+```json
 		"videos":  {
 			"low_bandwidth":  {
 				"url": "https://scontent.cdninstagram.com/hphotos-xaf1/t50.2886-16/11538903_845675268849135_720748683_s.mp4",
@@ -120,6 +123,7 @@ Note that the media "type" will be "video" instead of "image".
 				"height": 480
 			}
 		}
+```
 
 #### Display Data-Types
 
