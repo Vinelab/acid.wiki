@@ -78,7 +78,7 @@ A Facebook status is a text message posted in a profile or a page feed.
 
 `updated_time` is the String UTC time when the status was last updated.
 
-`place` is an object reflecting the location associated with the status. It contains the place 'name' and 'location' object.
+`place` is an object reflecting the location associated with the status. It contains the place `name` and `location` object.
 
 ##### Link
 
