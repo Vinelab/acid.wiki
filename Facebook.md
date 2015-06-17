@@ -39,7 +39,9 @@ No. And this is the reason why we have to make our own custom view in order to d
 
 #### Post Object
 
-##### Status update
+##### Status
+
+https://developers.facebook.com/docs/graph-api/reference/v2.3/status
 
 ```json
 {
@@ -56,7 +58,9 @@ No. And this is the reason why we have to make our own custom view in order to d
 }
 ```
 
-##### Status with 
+##### Photo
+
+https://developers.facebook.com/docs/graph-api/reference/photo
 
 ```json
 {
