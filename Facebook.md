@@ -39,6 +39,8 @@ No. And this is the reason why we have to make our own custom view in order to d
 
 #### Post Object
 
+We're looking at 4 types here starting v2.3: [status](https://developers.facebook.com/docs/graph-api/reference/v2.3/status), [photo](https://developers.facebook.com/docs/graph-api/reference/v2.3/photo), [video](https://developers.facebook.com/docs/graph-api/reference/2.3/video) and [offer](https://developers.facebook.com/docs/graph-api/reference/v2.3/offer).
+
 ##### Status
 
 https://developers.facebook.com/docs/graph-api/reference/v2.3/status
