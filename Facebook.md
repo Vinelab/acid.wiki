@@ -210,6 +210,64 @@ It represents a single photo posted on the profile of a user or a page. Adding m
 
 It represents a video posted on the profile of a user or a page. When embedding a video whether by selecting "embed post" or "embed video" will result in the same object. 
 
+```json
+{
+    "id": "1601250886814513", 
+    "created_time": "2015-06-17T17:23:38+0000", 
+    "description": "Teardrop!", 
+    "format": [
+        {
+            "embed_html": "<iframe src=\"https://www.facebook.com/video/embed?video_id=1601250886814513\" width=\"130\" height=\"73\" frameborder=\"0\"></iframe>", 
+            "filter": "130x130", 
+            "height": 73, 
+            "picture": "https://fbcdn-vthumb-a.akamaihd.net/hvthumb-ak-xta1/v/t15.0-10/s130x130/11331493_1601251046814497_81433111_n.jpg?oh=3b30e42b2230c5d7dcfc957b48d913bf&oe=5623588A&__gda__=1446084992_6d86a155a56c3a3e2ccb88d353812d54", 
+            "width": 130
+        }, 
+        {
+            "embed_html": "<iframe src=\"https://www.facebook.com/video/embed?video_id=1601250886814513\" width=\"480\" height=\"270\" frameborder=\"0\"></iframe>", 
+            "filter": "480x480", 
+            "height": 270, 
+            "picture": "https://fbcdn-vthumb-a.akamaihd.net/hvthumb-ak-xta1/v/t15.0-10/s480x480/11331493_1601251046814497_81433111_n.jpg?oh=ab40a6747251d48e286f7ecd17c979e1&oe=55E739DF&__gda__=1441257429_a88fa5dda79d5780b2474ce55e78a08b", 
+            "width": 480
+        }, 
+        {
+            "embed_html": "<iframe src=\"https://www.facebook.com/video/embed?video_id=1601250886814513\" width=\"720\" height=\"405\" frameborder=\"0\"></iframe>", 
+            "filter": "720x720", 
+            "height": 405, 
+            "picture": "https://fbcdn-vthumb-a.akamaihd.net/hvthumb-ak-xta1/v/t15.0-10/s720x720/11331493_1601251046814497_81433111_n.jpg?oh=ecf87b47235ea0e70ffc673282d60ae5&oe=55F97F90&__gda__=1441982618_80a98d18c7d67e3ece718de8cbd5b462", 
+            "width": 720
+        }, 
+        {
+            "embed_html": "<iframe src=\"https://www.facebook.com/video/embed?video_id=1601250886814513\" width=\"1280\" height=\"720\" frameborder=\"0\"></iframe>", 
+            "filter": "native", 
+            "height": 720, 
+            "picture": "https://fbcdn-vthumb-a.akamaihd.net/hvthumb-ak-xta1/v/t15.0-10/11331493_1601251046814497_81433111_n.jpg?oh=58ea9c33c0b2cd954dfc05a4cad3394f&oe=55F1259E&__gda__=1442121501_5aa630d782ead7e3441935771c9dfc39", 
+            "width": 1280
+        }
+    ], 
+    "from": {
+        "name": "Nabil edzz edzz", 
+        "category": "Comedian", 
+        "id": "1600885026851099"
+    }, 
+    "icon": "https://fbstatic-a.akamaihd.net/rsrc.php/v2/yD/r/DggDhA4z4tO.gif", 
+    "picture": "https://fbcdn-vthumb-a.akamaihd.net/hvthumb-ak-xta1/v/t15.0-10/p128x128/11331493_1601251046814497_81433111_n.jpg?oh=f4519d75f008b4062c7f6990dd25b385&oe=562691CD&__gda__=1445584071_6944c3afcf43bbc979c156c032b9f7ee", 
+    "source": "https://video.xx.fbcdn.net/hvideo-xpf1/v/t43.1792-2/10304291_1601250986814503_682634111_n.mp4?efg=eyJybHIiOjE1MDAsInJsYSI6MTAyNH0%3D&rl=1500&vabr=514&oh=24441473af2f8cb1b37d1692e2e67926&oe=55848F95", 
+    "updated_time": "2015-06-17T17:23:44+0000",
+    "metadata": {
+        "fields": [], 
+        "type": "video", 
+        "connections": {}
+    }
+}
+```
+
+`format` is the array containing the different formats of the video. Each `format` is a "Video Format" object, holding the following details: `embed_html`, `filter`, `height`, `width` and `picture` (the thumbnail of the video for the current format).
+
+`picture` is the URL for the thumbnail picture of the video.
+
+`source` is the URL of the original video posted.
+
 ##### Event
 
 It represents a Facebook event created. Note that the `cover` object containing the cover-image URL of the event is not being returned by the API.
