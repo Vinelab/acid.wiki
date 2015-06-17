@@ -121,7 +121,7 @@ It's basically a link shared on the feed.
 
 **picture** is the URL to the thumbnail image that is displayed by default.
 
-###### Photo
+##### Photo
 
 ```json
 {
