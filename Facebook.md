@@ -113,12 +113,95 @@ It's basically a link shared on the feed.
 
 **icon** is the URL of the icon representing this type of feed.
 
-**link* is the URL of the linked shared.
+**link** is the URL of the linked shared.
 
-**message* is the String message the author posted alongside the link.
+**message** is the String message the author posted alongside the link.
 
 **name** is the String title of the link, as taken from the site's title or meta tag.
 
 **picture** is the URL to the thumbnail image that is displayed by default.
+
+###### Photo
+
+```json
+{
+	"id": "1601130780159857", 
+	"created_time": "2015-06-17T10:00:11+0000", 
+	"from": {
+		"name": "Nabil edzz edzz", 
+		"category": "Comedian", 
+		"id": "1600885026851099"
+	}, 
+	"height": 590, 
+	"icon": "https://fbstatic-a.akamaihd.net/rsrc.php/v2/yz/r/StEh3RhPvjk.gif", 
+	"images": [
+		{
+		  "height": 590, 
+		  "source": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/11412230_1601130780159857_573172844577078013_n.jpg?oh=0f9b742b734375873c98ca70c6a3a485&oe=562CDEC2", 
+		  "width": 598
+		}, 
+		{
+		  "height": 480, 
+		  "source": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/p480x480/11412230_1601130780159857_573172844577078013_n.jpg?oh=d95e85a638102d56612e0941c80f0afe&oe=56343D3C", 
+		  "width": 486
+		}, 
+		{
+		  "height": 320, 
+		  "source": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/p320x320/11412230_1601130780159857_573172844577078013_n.jpg?oh=ca27abc442da30a613842cbc2b4050e0&oe=56310366", 
+		  "width": 324
+		}, 
+		{
+		  "height": 540, 
+		  "source": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/p180x540/11412230_1601130780159857_573172844577078013_n.jpg?oh=e76250b5555eeca397f137d209be8e11&oe=55E7F9DB", 
+		  "width": 547
+		}, 
+		{
+		  "height": 130, 
+		  "source": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/p130x130/11412230_1601130780159857_573172844577078013_n.jpg?oh=5658a5c298e2c54a6d5c10c1465902fc&oe=55E7B309", 
+		  "width": 131
+		}, 
+		{
+		  "height": 225, 
+		  "source": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/p75x225/11412230_1601130780159857_573172844577078013_n.jpg?oh=30a198d6e7eca53025ab714cc268d312&oe=5625998A", 
+		  "width": 228
+		}
+	], 
+	"link": "https://www.facebook.com/1600885026851099/photos/a.1600894440183491.1073741827.1600885026851099/1601130780159857/?type=1", 
+	"name": "Oh lord!", 
+	"picture": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/s130x130/11412230_1601130780159857_573172844577078013_n.jpg?oh=02902c303375bc80f7dc95c56d724181&oe=55EC6B1A", 
+	"place": {
+		"name": "Vinelab", 
+		"location": {
+		"city": "Beirut", 
+		"country": "Lebanon", 
+		"latitude": 33.8956667, 
+		"longitude": 35.50396
+    }, 
+	"id": "399221763530403"
+	}, 
+	"source": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/11412230_1601130780159857_573172844577078013_n.jpg?oh=0f9b742b734375873c98ca70c6a3a485&oe=562CDEC2", 
+	"updated_time": "2015-06-17T10:00:12+0000", 
+	"width": 598, 
+	"metadata": {
+		"fields": [], 
+		"type": "photo", 
+		"connections": {}
+	}
+}
+```
+
+**height** The height of this photo in pixels (unsigned int32)
+
+**width** The width of this photo in pixels (unsigned int32)
+
+**images** The array of the different representations of the photo. Each representation is a **Platform Image Source** object containing the `height`, `width` and image `source` URL.
+
+**link** The URL of the photo on Facebook.
+
+**name** The String caption provided by the user.
+
+**picture** The URL of the 100px wide representation of this photo.
+
+**source** The URL of the original photo added.
 
 #### Post UI Element
