@@ -70,15 +70,15 @@ A Facebook status is a text message posted in a profile or a page feed.
 }
 ```
 
-**id** is the String ID of the status.
+`id` is the String ID of the status.
 
-**from** is an object containing details about the profile that posted this status, like `name`, `category` and `id`.
+`from` is an object containing details about the profile that posted this status, like `name`, `category` and `id`.
 
-**message** is the String message of the status
+`message` is the String message of the status
 
-**updated_time** is the String UTC time when the status was last updated.
+`updated_time` is the String UTC time when the status was last updated.
 
-**place** is an object reflecting the location associated with the status. It contains the place 'name' and 'location' object.
+`place` is an object reflecting the location associated with the status. It contains the place 'name' and 'location' object.
 
 ##### Link
 
@@ -107,19 +107,19 @@ It's basically a link shared on the feed.
 }
 ```
 
-**created_time** is the String UTC time when the link was created.
+`created_time` is the String UTC time when the link was created.
 
-**description** is the String summary of the link, as taken from the site's description or meta tag.
+`description` is the String summary of the link, as taken from the site's description or meta tag.
 
-**icon** is the URL of the icon representing this type of feed.
+`icon` is the URL of the icon representing this type of feed.
 
-**link** is the URL of the linked shared.
+`link` is the URL of the linked shared.
 
-**message** is the String message the author posted alongside the link.
+`message` is the String message the author posted alongside the link.
 
-**name** is the String title of the link, as taken from the site's title or meta tag.
+`name` is the String title of the link, as taken from the site's title or meta tag.
 
-**picture** is the URL to the thumbnail image that is displayed by default.
+`picture` is the URL to the thumbnail image that is displayed by default.
 
 ##### Photo
 
@@ -190,18 +190,18 @@ It's basically a link shared on the feed.
 }
 ```
 
-**height** The height of this photo in pixels (unsigned int32)
+`height` The height of this photo in pixels (unsigned int32)
 
-**width** The width of this photo in pixels (unsigned int32)
+`width` The width of this photo in pixels (unsigned int32)
 
-**images** The array of the different representations of the photo. Each representation is a "Platform Image Source" object containing the `height`, `width` and image `source` URL.
+`images` The array of the different representations of the photo. Each representation is a "Platform Image Source" object containing the `height`, `width` and image `source` URL.
 
-**link** The URL of the photo on Facebook.
+`link` The URL of the photo on Facebook.
 
-**name** The String caption provided by the user.
+`name` The String caption provided by the user.
 
-**picture** The URL of the 100px wide representation of this photo.
+`picture` The URL of the 100px wide representation of this photo.
 
-**source** The URL of the original photo added.
+`source` The URL of the original photo added.
 
 #### Post UI Element
