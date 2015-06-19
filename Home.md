@@ -12,10 +12,10 @@ Acid is the abbreviation of Advanced Content user-Interface Displayer. Yes it do
 
 We're gonna be showing the embeds such as:
 
-* [Facebook post](https://github.com/Vinelab/acid/wiki/Facebook)
+* [Facebook posts](https://github.com/Vinelab/acid/wiki/Facebook)
 * [Twitter tweets](https://github.com/Vinelab/acid/wiki/Twitter)
 * [Instagram media](https://github.com/Vinelab/acid/wiki/Instagram)
-* [YouTube video](https://github.com/Vinelab/acid/wiki/Youtube)
+* [YouTube videos](https://github.com/Vinelab/acid/wiki/Youtube)
 
 Not to mention the in-text hyperlinks and redirection words.
 
@@ -31,7 +31,7 @@ Our mission will be to handle those detailed objects and display freely the cont
 
 ##### What's missing?
 
-Until now, the social providers (Facebook, Twitter, Instagram) haven't provided us with proper embed views in their SDKs. This will be explained in details in the next pages. This left us handling everything from scratch. So we're gonna build the UI basis. Anyone can customize the views depending on his product UI. We will always wait for the providers to include those native views in their SDKs in the future.
+Until now, the social providers (Facebook, Twitter, Instagram) haven't provided us with proper embed views in their SDKs, only YouTube did. This will be explained in details in the next pages. This left us handling everything from scratch. So we're gonna build the UI basis. Anyone can customize the views depending on his product UI. We will always wait for the providers to include those native views in their SDKs in the future. The shift will be smooth for sure.
 
 ##### Final thoughts
 
