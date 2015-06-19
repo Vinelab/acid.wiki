@@ -35,4 +35,4 @@ Until now, the social providers (Facebook, Twitter, Instagram) haven't provided 
 
 ##### Final thoughts
 
-We all hope this can be the first native solution in parsing and displaying such content. This should be done natively aside from a web view, and we hope to give the community the lead for this.
+We all hope this can be the first native solution in parsing and displaying such content. This should be done natively aside from a web view, and we hope to give the community the lead for that purpose.
