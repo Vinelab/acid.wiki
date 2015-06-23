@@ -213,143 +213,81 @@ After checking the different tweet options, the tweet objects can be listed as 4
 The difference with media tweets is in the `entities` object. Also there's an additional object called `extended_entities` containing the list of media.
 
 ```json
-{
-  "entities": {
-    "hashtags": [
-      {
-        "text": "acid",
-        "indices": [
-          19,
-          24
-        ]
-      },
-      {
-        "text": "testing",
-        "indices": [
-          25,
-          33
-        ]
-      }
-    ],
-    "symbols": [],
-    "user_mentions": [],
-    "urls": [],
-    "media": [
-      {
-        "id": 610734393812848600,
-        "id_str": "610734393812848641",
-        "indices": [
-          34,
-          56
-        ],
-        "media_url": "http://pbs.twimg.com/ext_tw_video_thumb/610734393812848641/pu/img/mv3kJii0RAY0FDS0.jpg",
-        "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/610734393812848641/pu/img/mv3kJii0RAY0FDS0.jpg",
-        "url": "http://t.co/ux9nTY6bYz",
-        "display_url": "pic.twitter.com/ux9nTY6bYz",
-        "expanded_url": "http://twitter.com/NabilSouk/status/610734477288054784/video/1",
-        "type": "photo",
-        "sizes": {
-          "small": {
-            "w": 340,
-            "h": 340,
-            "resize": "fit"
-          },
-          "thumb": {
-            "w": 150,
-            "h": 150,
-            "resize": "crop"
-          },
-          "medium": {
-            "w": 600,
-            "h": 600,
-            "resize": "fit"
-          },
-          "large": {
-            "w": 720,
-            "h": 720,
-            "resize": "fit"
-          }
-        }
-      }
+"extended_entities":  {
+    "media":  [
+       {
+			"id": 613466166028189700,
+			"id_str": "613466166028189697",
+			"indices":  [
+				11,
+				33
+			],
+			"media_url": "http://pbs.twimg.com/media/CIN4OkvUwAE1gJr.jpg",
+			"media_url_https": "https://pbs.twimg.com/media/CIN4OkvUwAE1gJr.jpg",
+			"url": "http://t.co/aUimvNycPW",
+			"display_url": "pic.twitter.com/aUimvNycPW",
+			"expanded_url": "http://twitter.com/NabilSouk/status/613466167403884544/photo/1",
+			"type": "photo",
+			"sizes":  {
+				"small":  {
+					"w": 340,
+					"h": 304,
+					"resize": "fit"
+				},
+				"thumb":  {
+					"w": 150,
+					"h": 150,
+					"resize": "crop"
+				},
+				"medium":  {
+					"w": 403,
+					"h": 361,
+					"resize": "fit"
+				},
+				"large":  {
+						"w": 403,
+						"h": 361,
+						"resize": "fit"
+				}
+			}	
+		},
+		{
+			"id": 613466165755547600,
+			"id_str": "613466165755547648",
+			"indices":  [
+				11,
+				33
+			],
+			"media_url": "http://pbs.twimg.com/media/CIN4OjuUkAA6xwK.jpg",
+			"media_url_https": "https://pbs.twimg.com/media/CIN4OjuUkAA6xwK.jpg",
+			"url": "http://t.co/aUimvNycPW",
+			"display_url": "pic.twitter.com/aUimvNycPW",
+			"expanded_url": "http://twitter.com/NabilSouk/status/613466167403884544/photo/1",
+			"type": "photo",
+			"sizes":  {
+				"medium":  {
+					"w": 500,
+					"h": 309,
+					"resize": "fit"
+				},
+				"thumb":  {
+					"w": 150,
+					"h": 150,
+					"resize": "crop"
+				},
+				"large":  {
+					"w": 500,
+					"h": 309,
+					"resize": "fit"
+				},
+				"small":  {
+					"w": 340,
+					"h": 210,
+					"resize": "fit"
+				}
+			}
+		}
     ]
-  },
-  "extended_entities": {
-    "media": [
-      {
-        "id": 610734393812848600,
-        "id_str": "610734393812848641",
-        "indices": [
-          34,
-          56
-        ],
-        "media_url": "http://pbs.twimg.com/ext_tw_video_thumb/610734393812848641/pu/img/mv3kJii0RAY0FDS0.jpg",
-        "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/610734393812848641/pu/img/mv3kJii0RAY0FDS0.jpg",
-        "url": "http://t.co/ux9nTY6bYz",
-        "display_url": "pic.twitter.com/ux9nTY6bYz",
-        "expanded_url": "http://twitter.com/NabilSouk/status/610734477288054784/video/1",
-        "type": "video",
-        "sizes": {
-          "small": {
-            "w": 340,
-            "h": 340,
-            "resize": "fit"
-          },
-          "thumb": {
-            "w": 150,
-            "h": 150,
-            "resize": "crop"
-          },
-          "medium": {
-            "w": 600,
-            "h": 600,
-            "resize": "fit"
-          },
-          "large": {
-            "w": 720,
-            "h": 720,
-            "resize": "fit"
-          }
-        },
-        "video_info": {
-          "aspect_ratio": [
-            1,
-            1
-          ],
-          "duration_millis": 10455,
-          "variants": [
-            {
-              "bitrate": 832000,
-              "content_type": "video/mp4",
-              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/vid/480x480/svOQRtsg94W66Zr0.mp4"
-            },
-            {
-              "content_type": "application/dash+xml",
-              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/pl/azx-E1kFU4FA2PD_.mpd"
-            },
-            {
-              "content_type": "application/x-mpegURL",
-              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/pl/azx-E1kFU4FA2PD_.m3u8"
-            },
-            {
-              "bitrate": 832000,
-              "content_type": "video/webm",
-              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/vid/480x480/svOQRtsg94W66Zr0.webm"
-            },
-            {
-              "bitrate": 320000,
-              "content_type": "video/mp4",
-              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/vid/240x240/qA00O7ouv0intIo-.mp4"
-            },
-            {
-              "bitrate": 1280000,
-              "content_type": "video/mp4",
-              "url": "https://video.twimg.com/ext_tw_video/610734393812848641/pu/vid/720x720/a-ircgL-kc-uY47E.mp4"
-            }
-          ]
-        }
-      }
-    ]
-  }
 }
 ```
 
