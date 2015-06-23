@@ -57,109 +57,154 @@ After checking the different tweet options, the tweet objects can be listed as 4
 
 ```json
 {
-  "created_at": "Tue Jun 16 09:39:49 +0000 2015",
-  "id": 610743573676458000,
-  "id_str": "610743573676457984",
-  "text": "@mulkave exploring tweets for #acid https://t.co/Nia6hWkp8A",
-  "source": "<a href="http://twitter.com" rel="nofollow">Twitter Web Client</a>",
-  "truncated": false,
-  "in_reply_to_status_id": null,
-  "in_reply_to_status_id_str": null,
-  "in_reply_to_user_id": 158660252,
-  "in_reply_to_user_id_str": "158660252",
-  "in_reply_to_screen_name": "mulkave",
-  "user":  {
-    "id": 407598537,
-    "id_str": "407598537",
-    "name": "Nabil Souk",
-    "screen_name": "NabilSouk",
-    "location": "",
-    "description": "",
-    "url": null,
-    "entities":  {
-      "description":  {
-        "urls":  []
-      }
-    },
-    "protected": false,
-    "followers_count": 66,
-    "friends_count": 86,
-    "listed_count": 0,
-    "created_at": "Tue Nov 08 08:43:24 +0000 2011",
-    "favourites_count": 6,
-    "utc_offset": 10800,
-    "time_zone": "Jerusalem",
-    "geo_enabled": false,
-    "verified": false,
-    "statuses_count": 136,
-    "lang": "en",
-    "contributors_enabled": false,
-    "is_translator": false,
-    "is_translation_enabled": false,
-    "profile_background_color": "C0DEED",
-    "profile_background_image_url": "http://abs.twimg.com/images/themes/theme1/bg.png",
-    "profile_background_image_url_https": "https://abs.twimg.com/images/themes/theme1/bg.png",
-    "profile_background_tile": false,
-    "profile_image_url": "http://pbs.twimg.com/profile_images/378800000429697618/92527ba3a1b35f7465bb44a29ee79a83_normal.jpeg",
-    "profile_image_url_https": "https://pbs.twimg.com/profile_images/378800000429697618/92527ba3a1b35f7465bb44a29ee79a83_normal.jpeg",
-    "profile_link_color": "0084B4",
-    "profile_sidebar_border_color": "C0DEED",
-    "profile_sidebar_fill_color": "DDEEF6",
-    "profile_text_color": "333333",
-    "profile_use_background_image": true,
-    "default_profile": true,
-    "default_profile_image": false,
-    "following": false,
-    "follow_request_sent": false,
-    "notifications": false
-  },
-  "geo": null,
-  "coordinates": null,
-  "place": null,
-  "contributors": null,
-  "is_quote_status": false,
-  "retweet_count": 0,
-  "favorite_count": 0,
-  "entities":  {
-    "hashtags":  [
-       {
-        "text": "acid",
-        "indices":  [
-          30,
-          35
-        ]
-      }
-    ],
-    "symbols":  [],
-    "user_mentions":  [
-       {
-        "screen_name": "mulkave",
-        "name": "Abed Halawi",
-        "id": 158660252,
-        "id_str": "158660252",
-        "indices":  [
-          0,
-          8
-        ]
-      }
-    ],
-    "urls":  [
-       {
-        "url": "https://t.co/Nia6hWkp8A",
-        "expanded_url": "https://github.com/Vinelab/acid",
-        "display_url": "github.com/Vinelab/acid",
-        "indices":  [
-          36,
-          59
-        ]
-      }
-    ]
-  },
-  "favorited": false,
-  "retweeted": false,
-  "possibly_sensitive": false,
-  "possibly_sensitive_appealable": false,
-  "lang": "en"
+	"created_at": "Tue Jun 16 09:39:49 +0000 2015",
+	"id": 610743573676458000,
+	"id_str": "610743573676457984",
+	"text": "@mulkave exploring tweets for #acid https://t.co/Nia6hWkp8A",
+	"source": "<a href="http://twitter.com" rel="nofollow">Twitter Web Client</a>",
+	"truncated": false,
+	"in_reply_to_status_id": null,
+	"in_reply_to_status_id_str": null,
+	"in_reply_to_user_id": 158660252,
+	"in_reply_to_user_id_str": "158660252",
+	"in_reply_to_screen_name": "mulkave",
+	"user":  {
+		"id": 407598537,
+		"id_str": "407598537",
+		"name": "Nabil Souk",
+		"screen_name": "NabilSouk",
+		"location": "",
+		"description": "",
+		"url": null,
+		"entities":  {
+			"description":  {
+				"urls":  []
+			}
+		},
+		"protected": false,
+		"followers_count": 66,
+		"friends_count": 86,
+		"listed_count": 0,
+		"created_at": "Tue Nov 08 08:43:24 +0000 2011",
+		"favourites_count": 6,
+		"utc_offset": 10800,
+		"time_zone": "Jerusalem",
+		"geo_enabled": false,
+		"verified": false,
+		"statuses_count": 136,
+		"lang": "en",
+		"contributors_enabled": false,
+		"is_translator": false,
+		"is_translation_enabled": false,
+		"profile_background_color": "C0DEED",
+		"profile_background_image_url": "http://abs.twimg.com/images/themes/theme1/bg.png",
+		"profile_background_image_url_https": "https://abs.twimg.com/images/themes/theme1/bg.png",
+		"profile_background_tile": false,
+		"profile_image_url": "http://pbs.twimg.com/profile_images/378800000429697618/92527ba3a1b35f7465bb44a29ee79a83_normal.jpeg",
+		"profile_image_url_https": "https://pbs.twimg.com/profile_images/378800000429697618/92527ba3a1b35f7465bb44a29ee79a83_normal.jpeg",
+		"profile_link_color": "0084B4",
+		"profile_sidebar_border_color": "C0DEED",
+		"profile_sidebar_fill_color": "DDEEF6",
+		"profile_text_color": "333333",
+		"profile_use_background_image": true,
+		"default_profile": true,
+		"default_profile_image": false,
+		"following": false,
+		"follow_request_sent": false,
+		"notifications": false
+	},
+	"geo":  {
+		"type": "Point",
+		"coordinates":  [
+			34.4512173,
+			35.8116313
+		]
+	},
+	"coordinates":  {
+		"type": "Point",
+		"coordinates":  [
+			35.8116313,
+			34.4512173
+		]
+	},
+	"place":  {
+		"id": "583bd538eb3129d1",
+		"url": "https://api.twitter.com/1.1/geo/id/583bd538eb3129d1.json",
+		"place_type": "country",
+		"name": "Lebanon",
+		"full_name": "Lebanon",
+		"country_code": "LB",
+		"country": "لبنان",
+		"contained_within":  [],
+		"bounding_box":  {
+			"type": "Polygon",
+			"coordinates":  [
+				[
+					[
+						35.0757711,
+						33.054742
+					],
+					[
+						36.6232583,
+						33.054742
+					],
+					[
+						36.6232583,
+						34.6919892
+					],
+					[
+						35.0757711,
+						34.6919892
+					]
+				]
+			]
+		},
+		"attributes":  {}
+	},
+	"contributors": null,
+	"is_quote_status": false,
+	"retweet_count": 0,
+	"favorite_count": 0,
+	"entities":  {
+		"hashtags":  [
+			{
+				"text": "acid",
+				"indices":  [
+					30,
+					35
+				]
+			}
+		],
+		"symbols":  [],
+		"user_mentions":  [
+			{
+				"screen_name": "mulkave",
+				"name": "Abed Halawi",
+				"id": 158660252,
+				"id_str": "158660252",
+				"indices":  [
+					0,
+					8
+				]
+			}
+		],
+		"urls":  [
+			{
+				"url": "https://t.co/Nia6hWkp8A",
+				"expanded_url": "https://github.com/Vinelab/acid",
+				"display_url": "github.com/Vinelab/acid",
+				"indices":  [
+					36,
+					59
+				]
+			}
+		]
+	},
+	"favorited": false,
+	"retweeted": false,
+	"possibly_sensitive": false,
+	"possibly_sensitive_appealable": false,
+	"lang": "en"
 }
 ```
 
