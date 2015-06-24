@@ -217,7 +217,7 @@ After checking the different tweet options, the tweet objects can be listed as 4
 ```
 ##### Tweet with Photos
 
-The difference with media tweets is in the `entities` object. Also there's an additional object called `extended_entities` containing the list of media.
+The difference with media tweets in our perspective is the additional object called `extended_entities` containing an array of attached media.
 
 ```json
 "extended_entities":  {
@@ -300,69 +300,10 @@ The difference with media tweets is in the `entities` object. Also there's an ad
 
 ##### Tweet with Video
 
-In the `extended_entities`, the `media` object will have a key `type` indicating `video`
+In the `extended_entities`, one `media` object in the array will have a key `type` indicating `video`
 
 ```json
 {
-"entities": {
-    "hashtags": [
-      {
-        "text": "acid",
-        "indices": [
-          19,
-          24
-        ]
-      },
-      {
-        "text": "testing",
-        "indices": [
-          25,
-          33
-        ]
-      }
-    ],
-    "symbols": [],
-    "user_mentions": [],
-    "urls": [],
-    "media": [
-      {
-        "id": 610734393812848600,
-        "id_str": "610734393812848641",
-        "indices": [
-          34,
-          56
-        ],
-        "media_url": "http://pbs.twimg.com/ext_tw_video_thumb/610734393812848641/pu/img/mv3kJii0RAY0FDS0.jpg",
-        "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/610734393812848641/pu/img/mv3kJii0RAY0FDS0.jpg",
-        "url": "http://t.co/ux9nTY6bYz",
-        "display_url": "pic.twitter.com/ux9nTY6bYz",
-        "expanded_url": "http://twitter.com/NabilSouk/status/610734477288054784/video/1",
-        "type": "photo",
-        "sizes": {
-          "small": {
-            "w": 340,
-            "h": 340,
-            "resize": "fit"
-          },
-          "thumb": {
-            "w": 150,
-            "h": 150,
-            "resize": "crop"
-          },
-          "medium": {
-            "w": 600,
-            "h": 600,
-            "resize": "fit"
-          },
-          "large": {
-            "w": 720,
-            "h": 720,
-            "resize": "fit"
-          }
-        }
-      }
-    ]
-  },
   "extended_entities": {
     "media": [
       {
@@ -445,62 +386,10 @@ In the `extended_entities`, the `media` object will have a key `type` indicating
 
 ##### Tweet with GIF
 
-In the `extended_entities`, the `media` object will have a key `type` indicating `animated_gif`
+In the `extended_entities`, one `media` object will have a key `type` indicating `animated_gif`
 
 ```json
 {
-  "entities": {
-    "hashtags": [
-      {
-        "text": "acid",
-        "indices": [
-          29,
-          34
-        ]
-      }
-    ],
-    "symbols": [],
-    "user_mentions": [],
-    "urls": [],
-    "media": [
-      {
-        "id": 610752067745919000,
-        "id_str": "610752067745918976",
-        "indices": [
-          35,
-          57
-        ],
-        "media_url": "http://pbs.twimg.com/tweet_video_thumb/CHnTxQvUsAAGDnT.png",
-        "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/CHnTxQvUsAAGDnT.png",
-        "url": "http://t.co/4ycWcXkjtR",
-        "display_url": "pic.twitter.com/4ycWcXkjtR",
-        "expanded_url": "http://twitter.com/NabilSouk/status/610752069696360448/photo/1",
-        "type": "photo",
-        "sizes": {
-          "small": {
-            "w": 340,
-            "h": 340,
-            "resize": "fit"
-          },
-          "thumb": {
-            "w": 150,
-            "h": 150,
-            "resize": "crop"
-          },
-          "medium": {
-            "w": 500,
-            "h": 500,
-            "resize": "fit"
-          },
-          "large": {
-            "w": 500,
-            "h": 500,
-            "resize": "fit"
-          }
-        }
-      }
-    ]
-  },
   "extended_entities": {
     "media": [
       {
@@ -579,6 +468,12 @@ The `user` object contains info related to the tweet creator. It holds a large n
 
 ##### entities
 
-The `entities` object will hold an indication of a media if any. All the media added will be listed in the `extended_entities`. We will only be using the `media` object if found.
+The `entities` object will hold the parsed details of a tweet text, like the hashtags and the mentioned users. The `media` object included doesn't concern our case. All the media added will be listed in the `extended_entities`. 
 
-The `media` holds the details of the preview photo we want to display. We are only concerned with the `media_url` attribute for now. To set the size of the photo needed for display, there's a `sizes` object indicating the possible resolutions. Each size has its own `width` and `height`, and the `resize` scale type. Adding :[size_name] in the end of the photo url is how to use this option.
+##### extended_entites
+
+The `extended_entities` object holds the details of all attached media in a single tweet.
+
+#### Displaying a photo with different sizes
+
+To set the size of the photo needed for display, there's a `sizes` dictionary indicating the possible resolutions. Each size has a name, its own `width` and `height`, and the `resize` scale type. Adding :[size_name] in the end of the photo url is how to use this option.
