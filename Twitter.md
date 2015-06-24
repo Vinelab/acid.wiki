@@ -207,7 +207,115 @@ After checking the different tweet options, the tweet objects can be listed as 4
   "lang": "en"
 }
 ```
+####  Tweet with Symbols
 
+```json
+{
+  "created_at": "Wed Jun 24 10:10:44 +0000 2015",
+  "id": 613650454870933504,
+  "id_str": "613650454870933504",
+  "text": "Testing Symbols $PESI $DOW $AAPL :)",
+  "source": "<a href=\"http:\/\/twitter.com\" rel=\"nofollow\">Twitter Web Client<\/a>",
+  "truncated": false,
+  "in_reply_to_status_id": null,
+  "in_reply_to_status_id_str": null,
+  "in_reply_to_user_id": null,
+  "in_reply_to_user_id_str": null,
+  "in_reply_to_screen_name": null,
+  "user": {
+    "id": 218055079,
+    "id_str": "218055079",
+    "name": "Ibrahim H Kteish",
+    "screen_name": "Bobj_c",
+    "location": "Lebanon",
+    "description": "iOS Dev.",
+    "url": null,
+    "entities": {
+      "description": {
+        "urls": [
+          
+        ]
+      }
+    },
+    "protected": false,
+    "followers_count": 125,
+    "friends_count": 127,
+    "listed_count": 10,
+    "created_at": "Sun Nov 21 08:49:53 +0000 2010",
+    "favourites_count": 2,
+    "utc_offset": 10800,
+    "time_zone": "Baghdad",
+    "geo_enabled": true,
+    "verified": false,
+    "statuses_count": 205,
+    "lang": "en",
+    "contributors_enabled": false,
+    "is_translator": false,
+    "is_translation_enabled": false,
+    "profile_background_color": "C0DEED",
+    "profile_background_image_url": "http:\/\/abs.twimg.com\/images\/themes\/theme1\/bg.png",
+    "profile_background_image_url_https": "https:\/\/abs.twimg.com\/images\/themes\/theme1\/bg.png",
+    "profile_background_tile": false,
+    "profile_image_url": "http:\/\/pbs.twimg.com\/profile_images\/3257953539\/96958f4e57f8134e283f9b3d3733bc79_normal.jpeg",
+    "profile_image_url_https": "https:\/\/pbs.twimg.com\/profile_images\/3257953539\/96958f4e57f8134e283f9b3d3733bc79_normal.jpeg",
+    "profile_link_color": "0084B4",
+    "profile_sidebar_border_color": "C0DEED",
+    "profile_sidebar_fill_color": "DDEEF6",
+    "profile_text_color": "333333",
+    "profile_use_background_image": true,
+    "has_extended_profile": false,
+    "default_profile": true,
+    "default_profile_image": false,
+    "following": null,
+    "follow_request_sent": null,
+    "notifications": null
+  },
+  "geo": null,
+  "coordinates": null,
+  "place": null,
+  "contributors": null,
+  "is_quote_status": false,
+  "retweet_count": 0,
+  "favorite_count": 0,
+  "entities": {
+    "hashtags": [
+      
+    ],
+    "symbols": [
+      {
+        "text": "PESI",
+        "indices": [
+          16,
+          21
+        ]
+      },
+      {
+        "text": "DOW",
+        "indices": [
+          22,
+          26
+        ]
+      },
+      {
+        "text": "AAPL",
+        "indices": [
+          27,
+          32
+        ]
+      }
+    ],
+    "user_mentions": [
+      
+    ],
+    "urls": [
+      
+    ]
+  },
+  "favorited": false,
+  "retweeted": false,
+  "lang": "in"
+}
+```
 ##### Tweet with Photos
 
 The difference with media tweets is in the `entities` object. Also there's an additional object called `extended_entities` containing the list of media.
