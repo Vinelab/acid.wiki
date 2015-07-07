@@ -464,7 +464,7 @@ The UTF-8 text of the status update.
 
 ##### user
 
-The `user` object contains info related to the tweet creator. It holds a large number of attributes. We will use the following: `id`, `name`, `screen_name`, `verified` (boolean indicating if the user is Twitter verified or not) and `profile_image_url`.
+The `user` object contains info related to the tweet creator. It holds a large number of attributes. We will use the following: `id`, `name`, `screen_name`(can contain up to 15 characters), `verified` (boolean indicating if the user is Twitter verified or not) and `profile_image_url`.
 
 ##### entities
 
