@@ -133,6 +133,13 @@ Note that the media "type" will be "video" instead of "image".
 }
 ```
 
+#### Instagram UI Element
+
+A native embedded Instagram media will look something like this: 
+
+![](http://s6.postimg.org/l75wlcq01/tweet_screenshot.jpg)
+
+
 #### Display Data-Types
 
 Since we took the responsibility of displaying an Instagram media natively, we chose the attributes we need to complete this task. Here's a list of it with a brief description about the usage of each one.
