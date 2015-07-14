@@ -170,7 +170,7 @@ This is the UNIX timestamp of when the media was posted by its creator. The time
 The media ID won't be used for now, but it's always good to have the ID!
 			
 ##### user
-The user object will hold the media creator's `username`, `profile_picture` url, `id` and his `full_name`. 
+The user object will hold the media creator's `username`, `profile_picture` url, `id` and his `full_name`. The user object does not contain any indication if it's a verified one or not like Twitter. The username has a limit of 30 characters.
 			
 ##### comments & likes
 The `comments` and `likes` objects hold the comments/likes made on the current media. Both objects contain two elements: the `count` and the `data` (the actual comments/likes array list). Usually the embed media only displays the count of comments and likes, therefore the `count` element is the only useful value for these 2 objects.
