@@ -137,7 +137,7 @@ Note that the media "type" will be "video" instead of "image".
 
 A native embedded Instagram media will look something like this: 
 
-![](http://s6.postimg.org/vdmaxsm8x/Capture.jpg)
+![](http://s6.postimg.org/nupdjxqqp/acid_embed_insta_view.jpg)
 
 
 #### Display Data-Types
