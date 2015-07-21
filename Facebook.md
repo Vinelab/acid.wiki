@@ -102,7 +102,6 @@ It's basically a link shared on the feed.
 		"category": "Comedian", 
 		"id": "1600885026851099"
 	}, 
-	"icon": "https://fbstatic-a.akamaihd.net/rsrc.php/v2/yD/r/aS8ecmYRys0.gif", 
 	"link": "http://www.youtube.com/watch?v=hUYzQaCCt2o", 
 	"message": "talking about a good afternoon", 
 	"name": "Roger Waters + David Gilmour: Comfortably Numb, Live, O2 Arena 2011", 
@@ -119,8 +118,6 @@ It's basically a link shared on the feed.
 `created_time` is the String UTC time when the link was created.
 
 `description` is the String summary of the link, as taken from the site's description or meta tag.
-
-`icon` is the URL of the icon representing this type of feed.
 
 `link` is the URL of the linked shared.
 
@@ -143,8 +140,7 @@ It represents a single photo posted on the profile of a user or a page. Adding m
 		"category": "Comedian", 
 		"id": "1600885026851099"
 	}, 
-	"height": 590, 
-	"icon": "https://fbstatic-a.akamaihd.net/rsrc.php/v2/yz/r/StEh3RhPvjk.gif", 
+	"height": 590,
 	"images": [
 		{
 		  "height": 590, 
@@ -258,8 +254,7 @@ It represents a video posted on the profile of a user or a page. When embedding 
         "name": "Nabil edzz edzz", 
         "category": "Comedian", 
         "id": "1600885026851099"
-    }, 
-    "icon": "https://fbstatic-a.akamaihd.net/rsrc.php/v2/yD/r/DggDhA4z4tO.gif", 
+    },
     "picture": "https://fbcdn-vthumb-a.akamaihd.net/hvthumb-ak-xta1/v/t15.0-10/p128x128/11331493_1601251046814497_81433111_n.jpg?oh=f4519d75f008b4062c7f6990dd25b385&oe=562691CD&__gda__=1445584071_6944c3afcf43bbc979c156c032b9f7ee", 
     "source": "https://video.xx.fbcdn.net/hvideo-xpf1/v/t43.1792-2/10304291_1601250986814503_682634111_n.mp4?efg=eyJybHIiOjE1MDAsInJsYSI6MTAyNH0%3D&rl=1500&vabr=514&oh=24441473af2f8cb1b37d1692e2e67926&oe=55848F95", 
     "updated_time": "2015-06-17T17:23:44+0000",
