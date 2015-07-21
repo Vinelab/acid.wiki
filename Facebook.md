@@ -45,7 +45,7 @@ We've also noticed that not all the expected data in a object is received, so we
 
 We're looking at 5 types that we're gonna support here: [status](https://developers.facebook.com/docs/graph-api/reference/v2.3/status), [photo](https://developers.facebook.com/docs/graph-api/reference/v2.3/photo), [video](https://developers.facebook.com/docs/graph-api/reference/2.3/video), [link](https://developers.facebook.com/docs/graph-api/reference/v2.3/link) and an [event](https://developers.facebook.com/docs/graph-api/reference/v2.3/event). For each type we will list an example response, and give the new useful attributes some definitions.
 
-One important note is to add **metadata=1* as a query parameter when making the API call in order to receive the type of the post object. If it wasn't set, it's not possible to tell what type of Facebook content to display.
+One important note is to add *metadata=1* as a query parameter when making the API call in order to receive the type of the post object. If it wasn't set, it's not possible to tell what type of Facebook content to display.
 
 ##### Status
 
