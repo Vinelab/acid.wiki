@@ -81,7 +81,7 @@ A Facebook status is a text message posted in a profile or a page feed.
 
 `id` is the String ID of the status.
 
-`from` is an object containing details about the profile that posted this status, like `name`, `category` and `id`.
+`from` is an object containing details about the profile that posted this status, like `name`, `id` and `category` and `id`. To fetch the page's profile picture, we only need the `id`, for example: graph.facebook.com/1600885026851099/picture?type=[type]
 
 `message` is the String message of the status
 
