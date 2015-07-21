@@ -4,7 +4,7 @@ Facebook is the rank 1 social network in the world. It has over 1 billion regist
 
 #### Facebook Post
 
-Like it's defined in their [documentation](https://developers.facebook.com/docs/graph-api/reference/v2.3/post), a Post is "an individual entry in a profile's feed. The profile could be a user, page, app, or group". What matters for use here are the various types of a Post to be displayed: link, status, photo, video and offer.
+Like it's defined in their [documentation](https://developers.facebook.com/docs/graph-api/reference/v2.3/post), a Post is "an individual entry in a profile's feed. The profile could be a user, page, app, or group". What matters for us here are the various types of a Post to be displayed: link, status, photo, video and offer.
 
 #### Facebook API
 
