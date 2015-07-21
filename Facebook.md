@@ -2,13 +2,16 @@
 
 Facebook is the rank 1 social network in the world. It has over 1 billion registered accounts. That's what makes it very important to use Facebook posts inside digital content. With Facebook, you can embed public posts from a personal profile or a page. And it is very easy to be done on the web. Let's see how we can do so natively on mobiles.
 
+
 #### Facebook Post
 
 Like it's defined in their [documentation](https://developers.facebook.com/docs/graph-api/reference/v2.3/post), a Post is "an individual entry in a profile's feed. The profile could be a user, page, app, or group". What matters for us here are the various types of a Post to be displayed: link, status, photo, video and offer.
 
+
 #### Facebook API
 
 As mobile developers, we never tried to communicate with the Facebook API directly. We're used to implement the Facebook SDK in our apps in order to access Facebook content.
+
 
 #### Mobile SDK
 
@@ -35,7 +38,8 @@ No. And this is the reason why we have to make our own custom view in order to d
 ##### What are we looking at here?
 
 In the rest we're gonna explain the type of data-objects we're gonna handle. Trying to display these different types is somehow tricky, because the objects differ. It's not like the Twitter or Instagram case. 
-We've also notices that not all the expected data in a object is received, so we will be trying to use a custom view for each type, and display the maximum data we have in order to cover the Facebook case.
+We've also noticed that not all the expected data in a object is received, so we will be trying to use a custom view for each type, and display the maximum data we have in order to cover the Facebook case.
+
 
 #### Post Object
 
