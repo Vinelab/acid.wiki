@@ -53,29 +53,35 @@ A Facebook status is a text message posted in a profile or a page feed.
 
 ```json
 {
-	"id": "1601161930156742", 
-	"from": {
-		"name": "Nabil edzz edzz", 
-		"category": "Comedian", 
-		"id": "1600885026851099"
-	}, 
-	"message": "Welcome everyone! I'm here to #entertain you all :D", 
-	"place": {
-		"name": "Vinelab", 
-		"location": {
-			"city": "Beirut", 
-			"country": "Lebanon", 
-			"latitude": 33.8956667, 
-			"longitude": 35.50396
-		}, 
-		"id": "399221763530403"
-	}, 
-	"updated_time": "2015-06-17T12:29:04+0000", 
-	"metadata": {
-		"fields": [], 
-		"type": "status", 
-		"connections": {}
-	}
+    "id": "1600885026851099_1601161930156742",
+    "from": {
+        "name": "Nabil edzz edzz",
+        "category": "Comedian",
+        "id": "1600885026851099"
+    },
+    "message": "Welcome everyone! I'm here to #entertain you all :D",
+    "story": "Nabil edzz edzz was feeling cool at Vinelab — feeling cool at Vinelab.",
+    "story_tags": {},
+    "actions": [],
+    "privacy": {},
+    "place": {
+        "id": "399221763530403",
+        "name": "Vinelab",
+        "location": {
+            "city": "Beirut",
+            "country": "Lebanon",
+            "latitude": 33.895378831341,
+            "longitude": 35.503820199307
+        }
+    },
+    "type": "status",
+    "status_type": "mobile_status_update",
+    "created_time": "2015-06-17T12:29:06+0000",
+    "updated_time": "2015-07-21T10:02:08+0000",
+    "is_hidden": false,
+    "is_expired": false,
+    "likes": {},
+    "comments": {}
 }
 ```
 
@@ -95,23 +101,30 @@ It's basically a link shared on the feed.
 
 ```json
 {
-	"created_time": "2015-06-17T12:16:25+0000", 
-	"description": "David Gilmour joining Roger Waters on The Wall to perform 'Comfortably Numb' at London's O2, May, 2011.", 
-	"from": {
-		"name": "Nabil edzz edzz", 
-		"category": "Comedian", 
-		"id": "1600885026851099"
-	}, 
-	"link": "http://www.youtube.com/watch?v=hUYzQaCCt2o", 
-	"message": "talking about a good afternoon", 
-	"name": "Roger Waters + David Gilmour: Comfortably Numb, Live, O2 Arena 2011", 
-	"picture": "https://fbexternal-a.akamaihd.net/safe_image.php?d=AQCAM0Wg68yONHYT&w=130&h=130&url=http%3A%2F%2Fi.ytimg.com%2Fvi%2FhUYzQaCCt2o%2Fmaxresdefault.jpg",
-	"metadata": {
-		"fields": [], 
-		"type": "link", 
-		"connections": {}
-	}, 
-	"id": "1601159926823609"
+    "id": "1600885026851099_1617709525168649",
+    "from": {
+        "name": "Nabil edzz edzz",
+        "category": "Comedian",
+        "id": "1600885026851099"
+    },
+    "message": "Two legends reunited!",
+    "picture": "https://fbexternal-a.akamaihd.net/safe_image.php?d=AQAWX9E0cVDXo3qM&w=130&h=130&url=http%3A%2F%2Fi.ytimg.com%2Fvi%2FhUYzQaCCt2o%2Fmaxresdefault.jpg&cfs=1",
+    "link": "https://www.youtube.com/watch?v=hUYzQaCCt2o",
+    "source": "https://www.youtube.com/embed/hUYzQaCCt2o?autoplay=1",
+    "name": "Roger Waters + David Gilmour: Comfortably Numb, Live, O2 Arena 2011",
+    "caption": "youtube.com",
+    "description": "David Gilmour joining Roger Waters on The Wall to perform 'Comfortably Numb' at London's O2, May, 2011.",
+    "icon": "https://www.facebook.com/images/icons/post.gif",
+    "actions": [],
+    "privacy": {},
+    "type": "video",
+    "status_type": "shared_story",
+    "created_time": "2015-08-06T11:28:20+0000",
+    "updated_time": "2015-08-06T11:28:20+0000",
+    "is_hidden": false,
+    "is_expired": false,
+    "likes": {},
+    "comments": {}
 }
 ```
 
@@ -133,67 +146,40 @@ It represents a single photo posted on the profile of a user or a page. Adding m
 
 ```json
 {
-	"id": "1601130780159857", 
-	"created_time": "2015-06-17T10:00:11+0000", 
-	"from": {
-		"name": "Nabil edzz edzz", 
-		"category": "Comedian", 
-		"id": "1600885026851099"
-	}, 
-	"height": 590,
-	"images": [
-		{
-		  "height": 590, 
-		  "source": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/11412230_1601130780159857_573172844577078013_n.jpg?oh=0f9b742b734375873c98ca70c6a3a485&oe=562CDEC2", 
-		  "width": 598
-		}, 
-		{
-		  "height": 480, 
-		  "source": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/p480x480/11412230_1601130780159857_573172844577078013_n.jpg?oh=d95e85a638102d56612e0941c80f0afe&oe=56343D3C", 
-		  "width": 486
-		}, 
-		{
-		  "height": 320, 
-		  "source": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/p320x320/11412230_1601130780159857_573172844577078013_n.jpg?oh=ca27abc442da30a613842cbc2b4050e0&oe=56310366", 
-		  "width": 324
-		}, 
-		{
-		  "height": 540, 
-		  "source": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/p180x540/11412230_1601130780159857_573172844577078013_n.jpg?oh=e76250b5555eeca397f137d209be8e11&oe=55E7F9DB", 
-		  "width": 547
-		}, 
-		{
-		  "height": 130, 
-		  "source": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/p130x130/11412230_1601130780159857_573172844577078013_n.jpg?oh=5658a5c298e2c54a6d5c10c1465902fc&oe=55E7B309", 
-		  "width": 131
-		}, 
-		{
-		  "height": 225, 
-		  "source": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/p75x225/11412230_1601130780159857_573172844577078013_n.jpg?oh=30a198d6e7eca53025ab714cc268d312&oe=5625998A", 
-		  "width": 228
-		}
-	], 
-	"link": "https://www.facebook.com/1600885026851099/photos/a.1600894440183491.1073741827.1600885026851099/1601130780159857/?type=1", 
-	"name": "Oh lord!", 
-	"picture": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/s130x130/11412230_1601130780159857_573172844577078013_n.jpg?oh=02902c303375bc80f7dc95c56d724181&oe=55EC6B1A", 
-	"place": {
-		"name": "Vinelab", 
-		"location": {
-		"city": "Beirut", 
-		"country": "Lebanon", 
-		"latitude": 33.8956667, 
-		"longitude": 35.50396
-    }, 
-	"id": "399221763530403"
-	}, 
-	"source": "https://scontent.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/11412230_1601130780159857_573172844577078013_n.jpg?oh=0f9b742b734375873c98ca70c6a3a485&oe=562CDEC2", 
-	"updated_time": "2015-06-17T10:00:12+0000", 
-	"width": 598, 
-	"metadata": {
-		"fields": [], 
-		"type": "photo", 
-		"connections": {}
-	}
+    "id": "1600885026851099_1601181660154769",
+    "from": {
+        "name": "Nabil edzz edzz",
+        "category": "Comedian",
+        "id": "1600885026851099"
+    },
+    "message": "The Palm Island",
+    "story": "Nabil edzz edzz at Vinelab",
+    "story_tags": {},
+    "picture": "https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xat1/v/t1.0-9/s130x130/11148425_1601181660154769_8443608761170906053_n.jpg?oh=5a1ebb7c98b6466f990bcf2f65cbc8fa&oe=564F14C0&__gda__=1448338539_2dbd30d1551bf86b0803a40fa7e9d481",
+    "link": "https://www.facebook.com/1600885026851099/photos/a.1601179790154956.1073741828.1600885026851099/1601181660154769/?type=1",
+    "name": "My first album!",
+    "icon": "https://www.facebook.com/images/icons/photo.gif",
+    "actions": [],
+    "privacy": {},
+    "place": {
+        "id": "399221763530403",
+        "name": "Vinelab",
+        "location": {
+            "city": "Beirut",
+            "country": "Lebanon",
+            "latitude": 33.895378831341,
+            "longitude": 35.503820199307
+        }
+    },
+    "type": "photo",
+    "status_type": "added_photos",
+    "object_id": "1601181660154769",
+    "created_time": "2015-06-17T13:37:03+0000",
+    "updated_time": "2015-06-17T13:37:03+0000",
+    "is_hidden": false,
+    "is_expired": false,
+    "likes": {},
+    "comments": {}
 }
 ```
 
@@ -217,52 +203,42 @@ It represents a video posted on the profile of a user or a page. When embedding 
 
 ```json
 {
-    "id": "1601250886814513", 
-    "created_time": "2015-06-17T17:23:38+0000", 
-    "description": "Teardrop!", 
-    "format": [
-        {
-            "embed_html": "<iframe src=\"https://www.facebook.com/video/embed?video_id=1601250886814513\" width=\"130\" height=\"73\" frameborder=\"0\"></iframe>", 
-            "filter": "130x130", 
-            "height": 73, 
-            "picture": "https://fbcdn-vthumb-a.akamaihd.net/hvthumb-ak-xta1/v/t15.0-10/s130x130/11331493_1601251046814497_81433111_n.jpg?oh=3b30e42b2230c5d7dcfc957b48d913bf&oe=5623588A&__gda__=1446084992_6d86a155a56c3a3e2ccb88d353812d54", 
-            "width": 130
-        }, 
-        {
-            "embed_html": "<iframe src=\"https://www.facebook.com/video/embed?video_id=1601250886814513\" width=\"480\" height=\"270\" frameborder=\"0\"></iframe>", 
-            "filter": "480x480", 
-            "height": 270, 
-            "picture": "https://fbcdn-vthumb-a.akamaihd.net/hvthumb-ak-xta1/v/t15.0-10/s480x480/11331493_1601251046814497_81433111_n.jpg?oh=ab40a6747251d48e286f7ecd17c979e1&oe=55E739DF&__gda__=1441257429_a88fa5dda79d5780b2474ce55e78a08b", 
-            "width": 480
-        }, 
-        {
-            "embed_html": "<iframe src=\"https://www.facebook.com/video/embed?video_id=1601250886814513\" width=\"720\" height=\"405\" frameborder=\"0\"></iframe>", 
-            "filter": "720x720", 
-            "height": 405, 
-            "picture": "https://fbcdn-vthumb-a.akamaihd.net/hvthumb-ak-xta1/v/t15.0-10/s720x720/11331493_1601251046814497_81433111_n.jpg?oh=ecf87b47235ea0e70ffc673282d60ae5&oe=55F97F90&__gda__=1441982618_80a98d18c7d67e3ece718de8cbd5b462", 
-            "width": 720
-        }, 
-        {
-            "embed_html": "<iframe src=\"https://www.facebook.com/video/embed?video_id=1601250886814513\" width=\"1280\" height=\"720\" frameborder=\"0\"></iframe>", 
-            "filter": "native", 
-            "height": 720, 
-            "picture": "https://fbcdn-vthumb-a.akamaihd.net/hvthumb-ak-xta1/v/t15.0-10/11331493_1601251046814497_81433111_n.jpg?oh=58ea9c33c0b2cd954dfc05a4cad3394f&oe=55F1259E&__gda__=1442121501_5aa630d782ead7e3441935771c9dfc39", 
-            "width": 1280
-        }
-    ], 
+    "id": "1600885026851099_1612735388999396",
     "from": {
-        "name": "Nabil edzz edzz", 
-        "category": "Comedian", 
+        "name": "Nabil edzz edzz",
+        "category": "Comedian",
         "id": "1600885026851099"
     },
-    "picture": "https://fbcdn-vthumb-a.akamaihd.net/hvthumb-ak-xta1/v/t15.0-10/p128x128/11331493_1601251046814497_81433111_n.jpg?oh=f4519d75f008b4062c7f6990dd25b385&oe=562691CD&__gda__=1445584071_6944c3afcf43bbc979c156c032b9f7ee", 
-    "source": "https://video.xx.fbcdn.net/hvideo-xpf1/v/t43.1792-2/10304291_1601250986814503_682634111_n.mp4?efg=eyJybHIiOjE1MDAsInJsYSI6MTAyNH0%3D&rl=1500&vabr=514&oh=24441473af2f8cb1b37d1692e2e67926&oe=55848F95", 
-    "updated_time": "2015-06-17T17:23:44+0000",
-    "metadata": {
-        "fields": [], 
-        "type": "video", 
-        "connections": {}
-    }
+    "message": "Ga333",
+    "story": "Nabil edzz edzz at Vinelab",
+    "story_tags": {},
+    "picture": "https://fbcdn-vthumb-a.akamaihd.net/hvthumb-ak-xat1/v/t15.0-10/s130x130/11331362_1612735582332710_723685294_n.jpg?oh=9ee0123cef23f264c42219a89fa4a98b&oe=564A59CD&__gda__=1448613453_7e94952f8e21a0cebee67fcd8002ddcc",
+    "link": "https://www.facebook.com/1600885026851099/videos/1612735388999396/",
+    "source": "https://video.xx.fbcdn.net/hvideo-xpt1/v/t42.1790-2/11716391_1612735508999384_1852642627_n.mp4?efg=eyJybHIiOjMwMCwicmxhIjo1MTJ9&oh=42975522a50acc6a1190874bb5bfa807&oe=55C5ADF0",
+    "name": "This is the video title",
+    "properties": [],
+    "icon": "https://www.facebook.com/images/icons/video.gif",
+    "actions": [],
+    "privacy": {},
+    "place": {
+        "id": "399221763530403",
+        "name": "Vinelab",
+        "location": {
+            "city": "Beirut",
+            "country": "Lebanon",
+            "latitude": 33.895378831341,
+            "longitude": 35.503820199307
+        }
+    },
+    "type": "video",
+    "status_type": "added_video",
+    "object_id": "1612735388999396",
+    "created_time": "2015-07-22T11:59:46+0000",
+    "updated_time": "2015-07-22T11:59:46+0000",
+    "is_hidden": false,
+    "is_expired": false,
+    "likes": {},
+    "comments": {}
 }
 ```
 
@@ -278,23 +254,38 @@ It represents a Facebook event created. Note that the `cover` object containing 
 
 ```json
 {
-	"description": "It's the first edzz edzz fever thrown in the MENA region!", 
-	"end_time": "2015-07-01T00:00:00+0300", 
-	"is_date_only": false, 
-	"name": "Edzz Edzz fever!", 
-	"owner": {
-		"name": "Nabil edzz edzz", 
-		"category": "Comedian", 
-		"id": "1600885026851099"
-	}, 
-	"start_time": "2015-06-30T21:00:00+0300", 
-	"updated_time": "2015-06-17T10:14:49+0000", 
-	"metadata": {
-		"fields": [], 
-		"type": "event", 
-			"connections": {}
-	}, 
-	"id": "383336808535816"
+    "id": "1600885026851099_1453969261579580",
+    "from": {
+        "name": "Nabil edzz edzz",
+        "category": "Comedian",
+        "id": "1600885026851099"
+    },
+    "story": "Nabil edzz edzz created an event.",
+    "story_tags": {},
+    "picture": "https://scontent.xx.fbcdn.net/hphotos-xtf1/v/t1.0-9/c39.0.130.130/p130x130/11800279_1617711795168422_6664817205831240864_n.jpg?oh=d71d0d74cff625e2e6ef471580fe9c2e&oe=564303DC",
+    "link": "https://www.facebook.com/events/1453969261579580/",
+    "name": "This is a far away event!",
+    "caption": "This is a far away event!",
+    "description": "Eddzzzz Edzzz fever",
+    "icon": "https://www.facebook.com/images/icons/event.gif",
+    "actions": [],
+    "privacy": {
+        "value": "EVERYONE",
+        "description": "",
+        "friends": "",
+        "allow": "",
+        "deny": ""
+    },
+    "type": "event",
+    "status_type": "created_event",
+    "object_id": "1453969261579580",
+    "created_time": "2015-08-06T11:43:06+0000",
+    "updated_time": "2015-08-06T11:43:06+0000",
+    "is_hidden": false,
+    "subscribed": true,
+    "is_expired": false,
+    "likes": {},
+    "comments": {}
 }
 ```
 
