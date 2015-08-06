@@ -269,13 +269,7 @@ It represents a Facebook event created. Note that the `cover` object containing 
     "description": "Eddzzzz Edzzz fever",
     "icon": "https://www.facebook.com/images/icons/event.gif",
     "actions": [],
-    "privacy": {
-        "value": "EVERYONE",
-        "description": "",
-        "friends": "",
-        "allow": "",
-        "deny": ""
-    },
+    "privacy": {},
     "type": "event",
     "status_type": "created_event",
     "object_id": "1453969261579580",
