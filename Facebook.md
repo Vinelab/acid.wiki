@@ -39,13 +39,15 @@ No. And this is the reason why we have to make our own custom view in order to d
 
 In the rest we're gonna explain the type of data-objects we're gonna handle. Trying to display these different types is somehow tricky, because the objects differ. It's not like the Twitter or Instagram case. 
 We've also noticed that not all the expected data in a object is received, so we will be trying to use a custom view for each type, and display the maximum data we have in order to cover the Facebook case.
+Update: During development, we've noticed that we can replace [post_id] with [page_id]_[post_id]. This way, the Graphe API will return more uniform objects, different a bit than its listed docs, but way better to use in the Facebook case.
 
 
 #### Post Object
 
-We're looking at 5 types that we're gonna support here: [status](https://developers.facebook.com/docs/graph-api/reference/v2.3/status), [photo](https://developers.facebook.com/docs/graph-api/reference/v2.3/photo), [video](https://developers.facebook.com/docs/graph-api/reference/2.3/video), [link](https://developers.facebook.com/docs/graph-api/reference/v2.3/link) and an [event](https://developers.facebook.com/docs/graph-api/reference/v2.3/event). For each type we will list an example response, and give the new useful attributes some definitions.
+We're looking at 5 types that we're gonna support here, using v2.3: [status](https://developers.facebook.com/docs/graph-api/reference/v2.3/status), [photo](https://developers.facebook.com/docs/graph-api/reference/v2.3/photo), [video](https://developers.facebook.com/docs/graph-api/reference/2.3/video), [link](https://developers.facebook.com/docs/graph-api/reference/v2.3/link) and an [event](https://developers.facebook.com/docs/graph-api/reference/v2.3/event). For each type we will list an example response, and give the new useful attributes some definitions.
 
 One important note is to add *metadata=1* as a query parameter when making the API call in order to receive the type of the post object. If it wasn't set, it's not possible to tell what type of Facebook content to display.
+Update: Once we used the [page_id]_[post_id] pattern in our API requests, the returned objects now contain the `type` field, so we don't need this workaround anymore.
 
 ##### Status
 
@@ -85,15 +87,22 @@ A Facebook status is a text message posted in a profile or a page feed.
 }
 ```
 
-`id` is the String ID of the status.
+`id` is the concatenation of the [page_id] and the [post_id].
 
-`from` is an object containing details about the profile that posted this status, like `name`, `id` and `category` and `id`. To fetch the page's profile picture, we only need the `id`, for example: graph.facebook.com/1600885026851099/picture?type=[type]
+`from` is an object containing details about the profile that posted this status, like `name`, `id` and `category`. To fetch the page's profile picture, we only need the `id`, for example: graph.facebook.com/1600885026851099/picture?type=[type].
 
-`message` is the String message of the status
-
-`updated_time` is the String UTC time when the status was last updated.
+`message` is the String message of the status.
 
 `place` is an object reflecting the location associated with the status. It contains the place `name` and `location` object.
+
+`type` indicating the type of the post.
+
+`created_time` is the String UTC time when the post was created.
+
+`updated_time` is the String UTC time when the post was last updated.
+
+![](http://s1.postimg.org/lho2tisbz/android_fb_view_status.jpg)
+
 
 ##### Link
 
@@ -128,17 +137,19 @@ It's basically a link shared on the feed.
 }
 ```
 
-`created_time` is the String UTC time when the link was created.
+`message` is the String message the author posted alongside the link.
 
-`description` is the String summary of the link, as taken from the site's description or meta tag.
+`picture` is the URL to the thumbnail image of the link.
 
 `link` is the URL of the linked shared.
 
-`message` is the String message the author posted alongside the link.
+`description` is the String summary of the link, as taken from the site's description or meta tag.
 
 `name` is the String title of the link, as taken from the site's title or meta tag.
 
-`picture` is the URL to the thumbnail image that is displayed by default.
+Note that if the Link shared is a video link (like a YouTube link for example), the post type returned is `video`. Therefor, for each `video` type, a check should be made on the `status_type` key/value. If the value is `shared_story`, than this is a `link`, and we're gonna add a play icon on top of the link's thumbnail.
+
+![](http://s16.postimg.org/4obisbp8l/android_fb_view_link.jpg)
 
 ##### Photo
 
@@ -183,19 +194,15 @@ It represents a single photo posted on the profile of a user or a page. Adding m
 }
 ```
 
-`height` is the height of this photo in pixels (unsigned int32)
-
-`width` is the width of this photo in pixels (unsigned int32)
-
-`images` is the array of the different representations of the photo. Each representation is a "Platform Image Source" object containing the `height`, `width` and image `source` URL.
-
-`link` is the URL of the photo on Facebook.
-
-`name` is the String caption provided by the user.
+`message` is the String caption of the photo, if set.
 
 `picture` is the URL of the 100px wide representation of this photo.
 
-`source` is the URL of the original photo added.
+`link` is the URL of the photo on Facebook.
+
+`name` is the String name of the photo album.
+
+![](http://s10.postimg.org/dabzn4p4p/android_fb_view_photo.jpg)
 
 ##### Video
 
@@ -242,15 +249,19 @@ It represents a video posted on the profile of a user or a page. When embedding 
 }
 ```
 
-`format` is the array containing the different formats of the video. Each `format` is a "Video Format" object, holding the following details: `embed_html`, `filter`, `height`, `width` and `picture` (the thumbnail of the video for the current format).
+`message` is the String caption of the video, if set.
 
-`picture` is the URL for the thumbnail picture of the video.
+`picture` is the URL of the thumbnail picture of this video.
 
-`source` is the URL of the original video posted.
+`link` is the URL of the photo on Facebook.
+
+`name` is the String title of the video.
+
+![](http://s11.postimg.org/mhdwaw76b/android_fb_view_video.jpg)
 
 ##### Event
 
-It represents a Facebook event created. Note that the `cover` object containing the cover-image URL of the event is not being returned by the API.
+It represents a Facebook event created. Note that in case of an event, we are forced to make another Graph call by using the post_id only and setting the missing keys. In our case: start_time, end_time, is_time_only, place and `cover`.
 
 ```json
 {
@@ -283,14 +294,46 @@ It represents a Facebook event created. Note that the `cover` object containing 
 }
 ```
 
+```
+{
+    "start_time": "2017-01-18T16:35:00+0200",
+    "end_time": "2017-01-18T19:35:00+0200",
+    "is_date_only": false,
+    "cover": {
+        "cover_id": "1617711795168422",
+        "offset_x": 0,
+        "offset_y": 0,
+        "source": "https://scontent.xx.fbcdn.net/hphotos-xfp1/t31.0-8/s720x720/11856416_1617711795168422_6664817205831240864_o.jpg",
+        "id": "1617711795168422"
+    },
+    "place": {
+        "name": "Vinelab",
+        "location": {
+            "city": "Beirut",
+            "country": "Lebanon",
+            "latitude": 33.895378831341,
+            "longitude": 35.503820199307
+        },
+        "id": "399221763530403"
+    },
+    "id": "1453969261579580"
+}
+```
+
+`link` is the direct link of the event's page.
+
+`name` is the String name of the event.
+
 `description` is the String long-form description of the event.
+
+`start_time` is the String UTC start time of the event.
 
 `end_time` is the String UTC end time of the event, if it was set by the owner.
 
 `is_date_only` is the Boolean indicating whether the event only has a date specified, but no time.
 
-`name` is the String name of the event.
+`cover` is the object containing the cover-image URL of the event, if set.
 
-`owner` is the same as `from`. It indicates the profile that created the event.
+`place` is the event's place, not the location associated with the post in this case.
 
-`start_time` is the String UTC start time of the event.
+![](http://s4.postimg.org/vlxlea3st/android_fb_view_event.jpg)
